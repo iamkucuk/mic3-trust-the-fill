@@ -1,0 +1,1843 @@
+{
+  "case_counts_by_dataset": {
+    "afm_height": 69,
+    "kpfm": 37,
+    "pfm_amplitude": 69,
+    "stem": 57,
+    "topography": 164
+  },
+  "command": "python3 spikes/1.27-trust-the-fill/local_val.py --v2-vs-v3",
+  "methods": {
+    "biharmonic_cal": {
+      "by_dataset": {
+        "afm_height": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.09198,
+              "coverage_90": 0.830283,
+              "crps": 0.00798,
+              "n": 11,
+              "nmae": 0.01073,
+              "nrmse": 0.014671,
+              "pearson": 0.95515,
+              "psnr": 39.871618,
+              "ssim": 0.910016,
+              "unc_err_corr": 0.307679
+            },
+            "cutoff": {
+              "calib_error": 0.198177,
+              "coverage_90": 0.74276,
+              "crps": 0.093992,
+              "n": 14,
+              "nmae": 0.124149,
+              "nrmse": 0.158468,
+              "pearson": 0.355653,
+              "psnr": 17.32482,
+              "ssim": 0.239269,
+              "unc_err_corr": 0.395711
+            },
+            "dropped_pixels": {
+              "calib_error": 0.13963,
+              "coverage_90": 0.937389,
+              "crps": 0.005459,
+              "n": 11,
+              "nmae": 0.005816,
+              "nrmse": 0.008592,
+              "pearson": 0.981333,
+              "psnr": 45.824103,
+              "ssim": 0.983958,
+              "unc_err_corr": 0.055827
+            },
+            "lakes": {
+              "calib_error": 0.072474,
+              "coverage_90": 0.845995,
+              "crps": 0.014606,
+              "n": 11,
+              "nmae": 0.019662,
+              "nrmse": 0.028433,
+              "pearson": 0.829628,
+              "psnr": 33.400747,
+              "ssim": 0.728791,
+              "unc_err_corr": 0.363995
+            },
+            "random_lines": {
+              "calib_error": 0.072626,
+              "coverage_90": 0.889813,
+              "crps": 0.004997,
+              "n": 11,
+              "nmae": 0.006634,
+              "nrmse": 0.009523,
+              "pearson": 0.978397,
+              "psnr": 44.984648,
+              "ssim": 0.986381,
+              "unc_err_corr": 0.047888
+            },
+            "scan_lines": {
+              "calib_error": 0.23805,
+              "coverage_90": 0.816814,
+              "crps": 0.010535,
+              "n": 11,
+              "nmae": 0.010474,
+              "nrmse": 0.015185,
+              "pearson": 0.944829,
+              "psnr": 40.243464,
+              "ssim": 0.911659,
+              "unc_err_corr": 0.296523
+            }
+          },
+          "overall": {
+            "calib_error": 0.135489,
+            "coverage_90": 0.843842,
+            "crps": 0.022928,
+            "n": 69,
+            "nmae": 0.029577,
+            "nrmse": 0.039145,
+            "pearson": 0.840832,
+            "psnr": 36.941567,
+            "ssim": 0.793346,
+            "unc_err_corr": 0.244604
+          }
+        },
+        "kpfm": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.121094,
+              "coverage_90": 0.765414,
+              "crps": 0.025192,
+              "n": 6,
+              "nmae": 0.033988,
+              "nrmse": 0.044043,
+              "pearson": 0.921949,
+              "psnr": 27.275652,
+              "ssim": 0.756401,
+              "unc_err_corr": 0.226414
+            },
+            "cutoff": {
+              "calib_error": 0.119806,
+              "coverage_90": 0.795136,
+              "crps": 0.19509,
+              "n": 7,
+              "nmae": 0.260764,
+              "nrmse": 0.313666,
+              "pearson": -0.011631,
+              "psnr": 10.158947,
+              "ssim": 0.026166,
+              "unc_err_corr": 0.263398
+            },
+            "dropped_pixels": {
+              "calib_error": 0.084948,
+              "coverage_90": 0.833802,
+              "crps": 0.016712,
+              "n": 6,
+              "nmae": 0.023054,
+              "nrmse": 0.029727,
+              "pearson": 0.958841,
+              "psnr": 30.7965,
+              "ssim": 0.947991,
+              "unc_err_corr": 0.041111
+            },
+            "lakes": {
+              "calib_error": 0.087449,
+              "coverage_90": 0.799342,
+              "crps": 0.037756,
+              "n": 6,
+              "nmae": 0.050327,
+              "nrmse": 0.068052,
+              "pearson": 0.743607,
+              "psnr": 23.402081,
+              "ssim": 0.457614,
+              "unc_err_corr": 0.267618
+            },
+            "random_lines": {
+              "calib_error": 0.145959,
+              "coverage_90": 0.745284,
+              "crps": 0.020184,
+              "n": 6,
+              "nmae": 0.026704,
+              "nrmse": 0.035974,
+              "pearson": 0.938874,
+              "psnr": 29.133805,
+              "ssim": 0.955163,
+              "unc_err_corr": 0.033583
+            },
+            "scan_lines": {
+              "calib_error": 0.282718,
+              "coverage_90": 0.611221,
+              "crps": 0.03168,
+              "n": 6,
+              "nmae": 0.040605,
+              "nrmse": 0.052748,
+              "pearson": 0.873943,
+              "psnr": 25.763392,
+              "ssim": 0.70518,
+              "unc_err_corr": 0.14266
+            }
+          },
+          "overall": {
+            "calib_error": 0.140329,
+            "coverage_90": 0.758366,
+            "crps": 0.054436,
+            "n": 37,
+            "nmae": 0.072574,
+            "nrmse": 0.090701,
+            "pearson": 0.737597,
+            "psnr": 24.421729,
+            "ssim": 0.641419,
+            "unc_err_corr": 0.162464
+          }
+        },
+        "pfm_amplitude": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.125521,
+              "coverage_90": 0.82921,
+              "crps": 0.033206,
+              "n": 11,
+              "nmae": 0.042806,
+              "nrmse": 0.059764,
+              "pearson": 0.834505,
+              "psnr": 26.506208,
+              "ssim": 0.731356,
+              "unc_err_corr": 0.18393
+            },
+            "cutoff": {
+              "calib_error": 0.112,
+              "coverage_90": 0.845627,
+              "crps": 0.153182,
+              "n": 14,
+              "nmae": 0.199122,
+              "nrmse": 0.251169,
+              "pearson": 0.20109,
+              "psnr": 12.867059,
+              "ssim": 0.10605,
+              "unc_err_corr": 0.308101
+            },
+            "dropped_pixels": {
+              "calib_error": 0.106929,
+              "coverage_90": 0.860134,
+              "crps": 0.021962,
+              "n": 11,
+              "nmae": 0.0287,
+              "nrmse": 0.039261,
+              "pearson": 0.937179,
+              "psnr": 30.909292,
+              "ssim": 0.94114,
+              "unc_err_corr": 0.036381
+            },
+            "lakes": {
+              "calib_error": 0.104958,
+              "coverage_90": 0.801113,
+              "crps": 0.054945,
+              "n": 11,
+              "nmae": 0.074149,
+              "nrmse": 0.097221,
+              "pearson": 0.656323,
+              "psnr": 22.996603,
+              "ssim": 0.439897,
+              "unc_err_corr": 0.334465
+            },
+            "random_lines": {
+              "calib_error": 0.103525,
+              "coverage_90": 0.816878,
+              "crps": 0.02339,
+              "n": 11,
+              "nmae": 0.030913,
+              "nrmse": 0.043092,
+              "pearson": 0.924966,
+              "psnr": 29.993895,
+              "ssim": 0.955971,
+              "unc_err_corr": 0.020535
+            },
+            "scan_lines": {
+              "calib_error": 0.176234,
+              "coverage_90": 0.805599,
+              "crps": 0.031558,
+              "n": 11,
+              "nmae": 0.038989,
+              "nrmse": 0.054192,
+              "pearson": 0.881446,
+              "psnr": 28.349014,
+              "ssim": 0.809384,
+              "unc_err_corr": 0.230904
+            }
+          },
+          "overall": {
+            "calib_error": 0.121528,
+            "coverage_90": 0.826427,
+            "crps": 0.053041,
+            "n": 69,
+            "nmae": 0.069113,
+            "nrmse": 0.090783,
+            "pearson": 0.739251,
+            "psnr": 25.270345,
+            "ssim": 0.663966,
+            "unc_err_corr": 0.185719
+          }
+        },
+        "stem": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.123392,
+              "coverage_90": 0.751378,
+              "crps": 0.058068,
+              "n": 9,
+              "nmae": 0.077268,
+              "nrmse": 0.097849,
+              "pearson": 0.540682,
+              "psnr": 21.449369,
+              "ssim": 0.624291,
+              "unc_err_corr": 0.003967
+            },
+            "cutoff": {
+              "calib_error": 0.109713,
+              "coverage_90": 0.832158,
+              "crps": 0.136967,
+              "n": 12,
+              "nmae": 0.177084,
+              "nrmse": 0.216751,
+              "pearson": 0.316411,
+              "psnr": 14.045313,
+              "ssim": 0.258032,
+              "unc_err_corr": 0.293123
+            },
+            "dropped_pixels": {
+              "calib_error": 0.169933,
+              "coverage_90": 0.747728,
+              "crps": 0.05343,
+              "n": 9,
+              "nmae": 0.070943,
+              "nrmse": 0.089206,
+              "pearson": 0.604582,
+              "psnr": 22.346211,
+              "ssim": 0.81884,
+              "unc_err_corr": 0.00184
+            },
+            "lakes": {
+              "calib_error": 0.099447,
+              "coverage_90": 0.80993,
+              "crps": 0.07577,
+              "n": 9,
+              "nmae": 0.1013,
+              "nrmse": 0.125851,
+              "pearson": 0.425316,
+              "psnr": 20.136385,
+              "ssim": 0.403467,
+              "unc_err_corr": 0.151561
+            },
+            "random_lines": {
+              "calib_error": 0.183613,
+              "coverage_90": 0.700682,
+              "crps": 0.051971,
+              "n": 9,
+              "nmae": 0.069862,
+              "nrmse": 0.088029,
+              "pearson": 0.609112,
+              "psnr": 22.380119,
+              "ssim": 0.893153,
+              "unc_err_corr": 1.9e-05
+            },
+            "scan_lines": {
+              "calib_error": 0.342922,
+              "coverage_90": 0.549291,
+              "crps": 0.059339,
+              "n": 9,
+              "nmae": 0.07003,
+              "nrmse": 0.088513,
+              "pearson": 0.601037,
+              "psnr": 22.211905,
+              "ssim": 0.65961,
+              "unc_err_corr": 0.029651
+            }
+          },
+          "overall": {
+            "calib_error": 0.171503,
+            "coverage_90": 0.731861,
+            "crps": 0.072591,
+            "n": 57,
+            "nmae": 0.094415,
+            "nrmse": 0.1177,
+            "pearson": 0.51619,
+            "psnr": 20.428217,
+            "ssim": 0.609565,
+            "unc_err_corr": 0.080027
+          }
+        },
+        "topography": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.056725,
+              "coverage_90": 0.89299,
+              "crps": 0.011167,
+              "n": 26,
+              "nmae": 0.015014,
+              "nrmse": 0.021587,
+              "pearson": 0.977377,
+              "psnr": 34.856893,
+              "ssim": 0.908996,
+              "unc_err_corr": 0.346246
+            },
+            "cutoff": {
+              "calib_error": 0.124671,
+              "coverage_90": 0.828589,
+              "crps": 0.135296,
+              "n": 34,
+              "nmae": 0.17699,
+              "nrmse": 0.223,
+              "pearson": 0.192914,
+              "psnr": 13.4888,
+              "ssim": 0.094939,
+              "unc_err_corr": 0.365373
+            },
+            "dropped_pixels": {
+              "calib_error": 0.120738,
+              "coverage_90": 0.959109,
+              "crps": 0.005454,
+              "n": 26,
+              "nmae": 0.005881,
+              "nrmse": 0.008237,
+              "pearson": 0.996438,
+              "psnr": 43.332628,
+              "ssim": 0.993896,
+              "unc_err_corr": 0.073166
+            },
+            "lakes": {
+              "calib_error": 0.080138,
+              "coverage_90": 0.872451,
+              "crps": 0.025586,
+              "n": 26,
+              "nmae": 0.034096,
+              "nrmse": 0.048897,
+              "pearson": 0.881653,
+              "psnr": 27.274553,
+              "ssim": 0.641733,
+              "unc_err_corr": 0.434276
+            },
+            "random_lines": {
+              "calib_error": 0.075509,
+              "coverage_90": 0.905073,
+              "crps": 0.005509,
+              "n": 26,
+              "nmae": 0.007146,
+              "nrmse": 0.010265,
+              "pearson": 0.99482,
+              "psnr": 41.279874,
+              "ssim": 0.993461,
+              "unc_err_corr": 0.073798
+            },
+            "scan_lines": {
+              "calib_error": 0.143193,
+              "coverage_90": 0.949478,
+              "crps": 0.01363,
+              "n": 26,
+              "nmae": 0.015343,
+              "nrmse": 0.022429,
+              "pearson": 0.977381,
+              "psnr": 34.243775,
+              "ssim": 0.911609,
+              "unc_err_corr": 0.355452
+            }
+          },
+          "overall": {
+            "calib_error": 0.100163,
+            "coverage_90": 0.901282,
+            "crps": 0.032774,
+            "n": 164,
+            "nmae": 0.042412,
+            "nrmse": 0.055736,
+            "pearson": 0.836764,
+            "psnr": 32.412754,
+            "ssim": 0.757439,
+            "unc_err_corr": 0.274718
+          }
+        }
+      },
+      "macro": {
+        "calib_error": 0.133802,
+        "coverage_90": 0.812356,
+        "crps": 0.047154,
+        "nmae": 0.061618,
+        "nrmse": 0.078813,
+        "pearson": 0.734127,
+        "psnr": 27.894922,
+        "ssim": 0.693147,
+        "unc_err_corr": 0.189506
+      }
+    },
+    "kalman_rts_guarded": {
+      "by_dataset": {
+        "afm_height": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.115673,
+              "coverage_90": 0.78305,
+              "crps": 0.008664,
+              "n": 11,
+              "nmae": 0.011675,
+              "nrmse": 0.015723,
+              "pearson": 0.959129,
+              "psnr": 38.399918,
+              "ssim": 0.909392,
+              "unc_err_corr": 0.248357
+            },
+            "cutoff": {
+              "calib_error": 0.339804,
+              "coverage_90": 0.570089,
+              "crps": 0.062556,
+              "n": 14,
+              "nmae": 0.077577,
+              "nrmse": 0.102696,
+              "pearson": 0.424125,
+              "psnr": 20.677326,
+              "ssim": 0.308401,
+              "unc_err_corr": 0.223377
+            },
+            "dropped_pixels": {
+              "calib_error": 0.100347,
+              "coverage_90": 0.893342,
+              "crps": 0.004887,
+              "n": 11,
+              "nmae": 0.006553,
+              "nrmse": 0.009254,
+              "pearson": 0.977945,
+              "psnr": 45.063935,
+              "ssim": 0.98111,
+              "unc_err_corr": 0.258299
+            },
+            "lakes": {
+              "calib_error": 0.237963,
+              "coverage_90": 0.640668,
+              "crps": 0.018589,
+              "n": 11,
+              "nmae": 0.02341,
+              "nrmse": 0.033565,
+              "pearson": 0.835382,
+              "psnr": 31.140045,
+              "ssim": 0.70081,
+              "unc_err_corr": 0.323708
+            },
+            "random_lines": {
+              "calib_error": 0.101192,
+              "coverage_90": 0.930218,
+              "crps": 0.005901,
+              "n": 11,
+              "nmae": 0.007695,
+              "nrmse": 0.015348,
+              "pearson": 0.972956,
+              "psnr": 37.35491,
+              "ssim": 0.974375,
+              "unc_err_corr": 0.619837
+            },
+            "scan_lines": {
+              "calib_error": 0.084022,
+              "coverage_90": 0.870461,
+              "crps": 0.007594,
+              "n": 11,
+              "nmae": 0.010204,
+              "nrmse": 0.014998,
+              "pearson": 0.951076,
+              "psnr": 39.625696,
+              "ssim": 0.915814,
+              "unc_err_corr": 0.305235
+            }
+          },
+          "overall": {
+            "calib_error": 0.163167,
+            "coverage_90": 0.781305,
+            "crps": 0.018032,
+            "n": 69,
+            "nmae": 0.022852,
+            "nrmse": 0.031931,
+            "pearson": 0.853436,
+            "psnr": 35.376972,
+            "ssim": 0.798317,
+            "unc_err_corr": 0.329802
+          }
+        },
+        "kpfm": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.176109,
+              "coverage_90": 0.707756,
+              "crps": 0.027305,
+              "n": 6,
+              "nmae": 0.036883,
+              "nrmse": 0.048522,
+              "pearson": 0.916518,
+              "psnr": 26.297349,
+              "ssim": 0.719703,
+              "unc_err_corr": 0.276076
+            },
+            "cutoff": {
+              "calib_error": 0.062859,
+              "coverage_90": 0.910147,
+              "crps": 0.084277,
+              "n": 7,
+              "nmae": 0.11503,
+              "nrmse": 0.14937,
+              "pearson": 0.121822,
+              "psnr": 16.609136,
+              "ssim": 0.055885,
+              "unc_err_corr": 0.161949
+            },
+            "dropped_pixels": {
+              "calib_error": 0.122154,
+              "coverage_90": 0.768376,
+              "crps": 0.016906,
+              "n": 6,
+              "nmae": 0.023184,
+              "nrmse": 0.029493,
+              "pearson": 0.960964,
+              "psnr": 30.81509,
+              "ssim": 0.946603,
+              "unc_err_corr": 0.063292
+            },
+            "lakes": {
+              "calib_error": 0.268268,
+              "coverage_90": 0.607113,
+              "crps": 0.048811,
+              "n": 6,
+              "nmae": 0.062877,
+              "nrmse": 0.08439,
+              "pearson": 0.562676,
+              "psnr": 21.579672,
+              "ssim": 0.312552,
+              "unc_err_corr": 0.28046
+            },
+            "random_lines": {
+              "calib_error": 0.047727,
+              "coverage_90": 0.847923,
+              "crps": 0.019511,
+              "n": 6,
+              "nmae": 0.026736,
+              "nrmse": 0.036761,
+              "pearson": 0.938576,
+              "psnr": 28.774231,
+              "ssim": 0.95297,
+              "unc_err_corr": 0.325508
+            },
+            "scan_lines": {
+              "calib_error": 0.137331,
+              "coverage_90": 0.75329,
+              "crps": 0.027907,
+              "n": 6,
+              "nmae": 0.038078,
+              "nrmse": 0.049641,
+              "pearson": 0.884695,
+              "psnr": 26.253682,
+              "ssim": 0.721858,
+              "unc_err_corr": 0.174034
+            }
+          },
+          "overall": {
+            "calib_error": 0.135741,
+            "coverage_90": 0.765767,
+            "crps": 0.037453,
+            "n": 37,
+            "nmae": 0.050464,
+            "nrmse": 0.066363,
+            "pearson": 0.730875,
+            "psnr": 25.05486,
+            "ssim": 0.618262,
+            "unc_err_corr": 0.213553
+          }
+        },
+        "pfm_amplitude": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.120462,
+              "coverage_90": 0.766394,
+              "crps": 0.031415,
+              "n": 11,
+              "nmae": 0.042558,
+              "nrmse": 0.060301,
+              "pearson": 0.815365,
+              "psnr": 25.95882,
+              "ssim": 0.727079,
+              "unc_err_corr": 0.359575
+            },
+            "cutoff": {
+              "calib_error": 0.120976,
+              "coverage_90": 0.813497,
+              "crps": 0.09449,
+              "n": 14,
+              "nmae": 0.125057,
+              "nrmse": 0.167829,
+              "pearson": 0.157585,
+              "psnr": 15.779291,
+              "ssim": 0.093027,
+              "unc_err_corr": 0.225713
+            },
+            "dropped_pixels": {
+              "calib_error": 0.097448,
+              "coverage_90": 0.794868,
+              "crps": 0.021565,
+              "n": 11,
+              "nmae": 0.029325,
+              "nrmse": 0.039378,
+              "pearson": 0.936784,
+              "psnr": 30.936294,
+              "ssim": 0.940362,
+              "unc_err_corr": 0.281137
+            },
+            "lakes": {
+              "calib_error": 0.1946,
+              "coverage_90": 0.691984,
+              "crps": 0.048469,
+              "n": 11,
+              "nmae": 0.065236,
+              "nrmse": 0.085771,
+              "pearson": 0.644717,
+              "psnr": 23.090195,
+              "ssim": 0.418123,
+              "unc_err_corr": 0.33242
+            },
+            "random_lines": {
+              "calib_error": 0.041968,
+              "coverage_90": 0.866722,
+              "crps": 0.023474,
+              "n": 11,
+              "nmae": 0.03196,
+              "nrmse": 0.045536,
+              "pearson": 0.91854,
+              "psnr": 29.0046,
+              "ssim": 0.949685,
+              "unc_err_corr": 0.396091
+            },
+            "scan_lines": {
+              "calib_error": 0.055592,
+              "coverage_90": 0.841462,
+              "crps": 0.028524,
+              "n": 11,
+              "nmae": 0.038932,
+              "nrmse": 0.054189,
+              "pearson": 0.880444,
+              "psnr": 28.087696,
+              "ssim": 0.803603,
+              "unc_err_corr": 0.354689
+            }
+          },
+          "overall": {
+            "calib_error": 0.105174,
+            "coverage_90": 0.795821,
+            "crps": 0.041323,
+            "n": 69,
+            "nmae": 0.055511,
+            "nrmse": 0.075501,
+            "pearson": 0.725573,
+            "psnr": 25.476149,
+            "ssim": 0.655313,
+            "unc_err_corr": 0.324937
+          }
+        },
+        "stem": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.051362,
+              "coverage_90": 0.844288,
+              "crps": 0.046682,
+              "n": 9,
+              "nmae": 0.065351,
+              "nrmse": 0.082382,
+              "pearson": 0.558855,
+              "psnr": 22.951066,
+              "ssim": 0.662314,
+              "unc_err_corr": 0.100042
+            },
+            "cutoff": {
+              "calib_error": 0.167342,
+              "coverage_90": 0.852184,
+              "crps": 0.115406,
+              "n": 12,
+              "nmae": 0.145708,
+              "nrmse": 0.190615,
+              "pearson": 0.156241,
+              "psnr": 15.167665,
+              "ssim": 0.193994,
+              "unc_err_corr": 0.172292
+            },
+            "dropped_pixels": {
+              "calib_error": 0.163276,
+              "coverage_90": 0.726363,
+              "crps": 0.044897,
+              "n": 9,
+              "nmae": 0.061369,
+              "nrmse": 0.077269,
+              "pearson": 0.646066,
+              "psnr": 23.595407,
+              "ssim": 0.854226,
+              "unc_err_corr": 0.074451
+            },
+            "lakes": {
+              "calib_error": 0.041246,
+              "coverage_90": 0.915908,
+              "crps": 0.049322,
+              "n": 9,
+              "nmae": 0.068776,
+              "nrmse": 0.086756,
+              "pearson": 0.44585,
+              "psnr": 22.977445,
+              "ssim": 0.431578,
+              "unc_err_corr": 0.096664
+            },
+            "random_lines": {
+              "calib_error": 0.063982,
+              "coverage_90": 0.83191,
+              "crps": 0.04709,
+              "n": 9,
+              "nmae": 0.065611,
+              "nrmse": 0.084859,
+              "pearson": 0.621223,
+              "psnr": 22.303741,
+              "ssim": 0.896664,
+              "unc_err_corr": 0.198002
+            },
+            "scan_lines": {
+              "calib_error": 0.063199,
+              "coverage_90": 0.832418,
+              "crps": 0.048378,
+              "n": 9,
+              "nmae": 0.067583,
+              "nrmse": 0.085434,
+              "pearson": 0.595934,
+              "psnr": 22.53449,
+              "ssim": 0.661384,
+              "unc_err_corr": 0.106409
+            }
+          },
+          "overall": {
+            "calib_error": 0.091735,
+            "coverage_90": 0.833845,
+            "crps": 0.058629,
+            "n": 57,
+            "nmae": 0.079066,
+            "nrmse": 0.101219,
+            "pearson": 0.504028,
+            "psnr": 21.588302,
+            "ssim": 0.616693,
+            "unc_err_corr": 0.124643
+          }
+        },
+        "topography": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.146698,
+              "coverage_90": 0.744709,
+              "crps": 0.016396,
+              "n": 26,
+              "nmae": 0.021478,
+              "nrmse": 0.03068,
+              "pearson": 0.959515,
+              "psnr": 31.551551,
+              "ssim": 0.848122,
+              "unc_err_corr": 0.342459
+            },
+            "cutoff": {
+              "calib_error": 0.223336,
+              "coverage_90": 0.664969,
+              "crps": 0.099142,
+              "n": 34,
+              "nmae": 0.129128,
+              "nrmse": 0.167825,
+              "pearson": 0.164481,
+              "psnr": 15.77742,
+              "ssim": 0.094675,
+              "unc_err_corr": 0.217896
+            },
+            "dropped_pixels": {
+              "calib_error": 0.081415,
+              "coverage_90": 0.922568,
+              "crps": 0.005915,
+              "n": 26,
+              "nmae": 0.007906,
+              "nrmse": 0.010929,
+              "pearson": 0.994316,
+              "psnr": 40.803962,
+              "ssim": 0.98944,
+              "unc_err_corr": 0.252375
+            },
+            "lakes": {
+              "calib_error": 0.337426,
+              "coverage_90": 0.526728,
+              "crps": 0.037309,
+              "n": 26,
+              "nmae": 0.046091,
+              "nrmse": 0.063243,
+              "pearson": 0.812789,
+              "psnr": 24.657902,
+              "ssim": 0.501556,
+              "unc_err_corr": 0.45493
+            },
+            "random_lines": {
+              "calib_error": 0.101974,
+              "coverage_90": 0.950185,
+              "crps": 0.00752,
+              "n": 26,
+              "nmae": 0.009544,
+              "nrmse": 0.019188,
+              "pearson": 0.987124,
+              "psnr": 34.676539,
+              "ssim": 0.980849,
+              "unc_err_corr": 0.612521
+            },
+            "scan_lines": {
+              "calib_error": 0.067463,
+              "coverage_90": 0.868892,
+              "crps": 0.012669,
+              "n": 26,
+              "nmae": 0.016948,
+              "nrmse": 0.024987,
+              "pearson": 0.973421,
+              "psnr": 33.07799,
+              "ssim": 0.897179,
+              "unc_err_corr": 0.330323
+            }
+          },
+          "overall": {
+            "calib_error": 0.159719,
+            "coverage_90": 0.779675,
+            "crps": 0.029825,
+            "n": 164,
+            "nmae": 0.038516,
+            "nrmse": 0.052809,
+            "pearson": 0.815274,
+            "psnr": 30.090894,
+            "ssim": 0.718637,
+            "unc_err_corr": 0.368417
+          }
+        }
+      },
+      "macro": {
+        "calib_error": 0.131107,
+        "coverage_90": 0.791283,
+        "crps": 0.037052,
+        "nmae": 0.049282,
+        "nrmse": 0.065565,
+        "pearson": 0.725837,
+        "psnr": 27.517435,
+        "ssim": 0.681444,
+        "unc_err_corr": 0.27227
+      }
+    },
+    "trust_the_fill_v2": {
+      "by_dataset": {
+        "afm_height": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.059353,
+              "coverage_90": 0.893576,
+              "crps": 0.007632,
+              "n": 11,
+              "nmae": 0.010305,
+              "nrmse": 0.013996,
+              "pearson": 0.962229,
+              "psnr": 39.987523,
+              "ssim": 0.917225,
+              "unc_err_corr": 0.354618
+            },
+            "cutoff": {
+              "calib_error": 0.057665,
+              "coverage_90": 0.908918,
+              "crps": 0.049105,
+              "n": 14,
+              "nmae": 0.067428,
+              "nrmse": 0.089337,
+              "pearson": 0.48475,
+              "psnr": 21.844269,
+              "ssim": 0.305567,
+              "unc_err_corr": 0.224735
+            },
+            "dropped_pixels": {
+              "calib_error": 0.083192,
+              "coverage_90": 0.923986,
+              "crps": 0.004427,
+              "n": 11,
+              "nmae": 0.005951,
+              "nrmse": 0.008598,
+              "pearson": 0.979937,
+              "psnr": 45.783238,
+              "ssim": 0.983375,
+              "unc_err_corr": 0.354628
+            },
+            "lakes": {
+              "calib_error": 0.076506,
+              "coverage_90": 0.8437,
+              "crps": 0.013898,
+              "n": 11,
+              "nmae": 0.018997,
+              "nrmse": 0.02754,
+              "pearson": 0.859823,
+              "psnr": 33.492945,
+              "ssim": 0.748351,
+              "unc_err_corr": 0.396787
+            },
+            "random_lines": {
+              "calib_error": 0.088223,
+              "coverage_90": 0.923791,
+              "crps": 0.005377,
+              "n": 11,
+              "nmae": 0.006656,
+              "nrmse": 0.009498,
+              "pearson": 0.977591,
+              "psnr": 45.088987,
+              "ssim": 0.986463,
+              "unc_err_corr": 0.313616
+            },
+            "scan_lines": {
+              "calib_error": 0.085549,
+              "coverage_90": 0.881902,
+              "crps": 0.007438,
+              "n": 11,
+              "nmae": 0.009986,
+              "nrmse": 0.014537,
+              "pearson": 0.95289,
+              "psnr": 39.966934,
+              "ssim": 0.91786,
+              "unc_err_corr": 0.354553
+            }
+          },
+          "overall": {
+            "calib_error": 0.075081,
+            "coverage_90": 0.895979,
+            "crps": 0.014646,
+            "n": 69,
+            "nmae": 0.019887,
+            "nrmse": 0.027251,
+            "pearson": 0.869537,
+            "psnr": 37.693983,
+            "ssim": 0.809807,
+            "unc_err_corr": 0.333156
+          }
+        },
+        "kpfm": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.046932,
+              "coverage_90": 0.893184,
+              "crps": 0.024356,
+              "n": 6,
+              "nmae": 0.033749,
+              "nrmse": 0.043853,
+              "pearson": 0.926422,
+              "psnr": 27.240953,
+              "ssim": 0.756759,
+              "unc_err_corr": 0.299835
+            },
+            "cutoff": {
+              "calib_error": 0.034371,
+              "coverage_90": 0.881701,
+              "crps": 0.063588,
+              "n": 7,
+              "nmae": 0.087612,
+              "nrmse": 0.11495,
+              "pearson": 0.197455,
+              "psnr": 18.895056,
+              "ssim": 0.0472,
+              "unc_err_corr": 0.053206
+            },
+            "dropped_pixels": {
+              "calib_error": 0.056956,
+              "coverage_90": 0.872591,
+              "crps": 0.016287,
+              "n": 6,
+              "nmae": 0.022537,
+              "nrmse": 0.028858,
+              "pearson": 0.961758,
+              "psnr": 31.04553,
+              "ssim": 0.950092,
+              "unc_err_corr": 0.104368
+            },
+            "lakes": {
+              "calib_error": 0.05775,
+              "coverage_90": 0.86061,
+              "crps": 0.038337,
+              "n": 6,
+              "nmae": 0.052999,
+              "nrmse": 0.070892,
+              "pearson": 0.718057,
+              "psnr": 23.076105,
+              "ssim": 0.405849,
+              "unc_err_corr": 0.296672
+            },
+            "random_lines": {
+              "calib_error": 0.060828,
+              "coverage_90": 0.930493,
+              "crps": 0.019344,
+              "n": 6,
+              "nmae": 0.025959,
+              "nrmse": 0.034347,
+              "pearson": 0.943572,
+              "psnr": 29.550308,
+              "ssim": 0.957963,
+              "unc_err_corr": 0.198275
+            },
+            "scan_lines": {
+              "calib_error": 0.128198,
+              "coverage_90": 0.789752,
+              "crps": 0.027575,
+              "n": 6,
+              "nmae": 0.037569,
+              "nrmse": 0.048777,
+              "pearson": 0.888901,
+              "psnr": 26.403727,
+              "ssim": 0.725541,
+              "unc_err_corr": 0.163037
+            }
+          },
+          "overall": {
+            "calib_error": 0.064173,
+            "coverage_90": 0.871388,
+            "crps": 0.031581,
+            "n": 37,
+            "nmae": 0.043404,
+            "nrmse": 0.056946,
+            "pearson": 0.772694,
+            "psnr": 26.03528,
+            "ssim": 0.640567,
+            "unc_err_corr": 0.185899
+          }
+        },
+        "pfm_amplitude": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.035879,
+              "coverage_90": 0.899179,
+              "crps": 0.029089,
+              "n": 11,
+              "nmae": 0.040373,
+              "nrmse": 0.056568,
+              "pearson": 0.838064,
+              "psnr": 26.706447,
+              "ssim": 0.742691,
+              "unc_err_corr": 0.372542
+            },
+            "cutoff": {
+              "calib_error": 0.06465,
+              "coverage_90": 0.890112,
+              "crps": 0.067259,
+              "n": 14,
+              "nmae": 0.094188,
+              "nrmse": 0.12143,
+              "pearson": 0.274425,
+              "psnr": 18.73965,
+              "ssim": 0.076561,
+              "unc_err_corr": 0.162005
+            },
+            "dropped_pixels": {
+              "calib_error": 0.055835,
+              "coverage_90": 0.873563,
+              "crps": 0.020508,
+              "n": 11,
+              "nmae": 0.028257,
+              "nrmse": 0.038259,
+              "pearson": 0.939406,
+              "psnr": 31.191776,
+              "ssim": 0.943366,
+              "unc_err_corr": 0.32752
+            },
+            "lakes": {
+              "calib_error": 0.056186,
+              "coverage_90": 0.859613,
+              "crps": 0.044287,
+              "n": 11,
+              "nmae": 0.062345,
+              "nrmse": 0.08083,
+              "pearson": 0.698581,
+              "psnr": 23.855338,
+              "ssim": 0.458648,
+              "unc_err_corr": 0.317921
+            },
+            "random_lines": {
+              "calib_error": 0.059963,
+              "coverage_90": 0.926849,
+              "crps": 0.022586,
+              "n": 11,
+              "nmae": 0.030696,
+              "nrmse": 0.042244,
+              "pearson": 0.926241,
+              "psnr": 30.127843,
+              "ssim": 0.956534,
+              "unc_err_corr": 0.33785
+            },
+            "scan_lines": {
+              "calib_error": 0.047332,
+              "coverage_90": 0.854101,
+              "crps": 0.027547,
+              "n": 11,
+              "nmae": 0.037877,
+              "nrmse": 0.052218,
+              "pearson": 0.888294,
+              "psnr": 28.344781,
+              "ssim": 0.81028,
+              "unc_err_corr": 0.368884
+            }
+          },
+          "overall": {
+            "calib_error": 0.053308,
+            "coverage_90": 0.883903,
+            "crps": 0.035213,
+            "n": 69,
+            "nmae": 0.048956,
+            "nrmse": 0.065258,
+            "pearson": 0.760835,
+            "psnr": 26.494306,
+            "ssim": 0.66468,
+            "unc_err_corr": 0.314454
+          }
+        },
+        "stem": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.017313,
+              "coverage_90": 0.88819,
+              "crps": 0.042898,
+              "n": 9,
+              "nmae": 0.06008,
+              "nrmse": 0.076451,
+              "pearson": 0.652999,
+              "psnr": 23.404101,
+              "ssim": 0.692432,
+              "unc_err_corr": 0.118891
+            },
+            "cutoff": {
+              "calib_error": 0.094545,
+              "coverage_90": 0.83859,
+              "crps": 0.098426,
+              "n": 12,
+              "nmae": 0.131255,
+              "nrmse": 0.167718,
+              "pearson": 0.259111,
+              "psnr": 16.588988,
+              "ssim": 0.261071,
+              "unc_err_corr": 0.282361
+            },
+            "dropped_pixels": {
+              "calib_error": 0.061141,
+              "coverage_90": 0.850533,
+              "crps": 0.042292,
+              "n": 9,
+              "nmae": 0.05911,
+              "nrmse": 0.074423,
+              "pearson": 0.679919,
+              "psnr": 23.788253,
+              "ssim": 0.860993,
+              "unc_err_corr": 0.075785
+            },
+            "lakes": {
+              "calib_error": 0.03117,
+              "coverage_90": 0.911875,
+              "crps": 0.0435,
+              "n": 9,
+              "nmae": 0.060966,
+              "nrmse": 0.076866,
+              "pearson": 0.635651,
+              "psnr": 23.662802,
+              "ssim": 0.501142,
+              "unc_err_corr": 0.109692
+            },
+            "random_lines": {
+              "calib_error": 0.019946,
+              "coverage_90": 0.911811,
+              "crps": 0.042369,
+              "n": 9,
+              "nmae": 0.059487,
+              "nrmse": 0.075132,
+              "pearson": 0.679697,
+              "psnr": 23.626905,
+              "ssim": 0.917534,
+              "unc_err_corr": 0.128447
+            },
+            "scan_lines": {
+              "calib_error": 0.03859,
+              "coverage_90": 0.856771,
+              "crps": 0.044934,
+              "n": 9,
+              "nmae": 0.062871,
+              "nrmse": 0.079408,
+              "pearson": 0.633467,
+              "psnr": 23.109542,
+              "ssim": 0.688419,
+              "unc_err_corr": 0.080652
+            }
+          },
+          "overall": {
+            "calib_error": 0.043784,
+            "coverage_90": 0.876295,
+            "crps": 0.052403,
+            "n": 57,
+            "nmae": 0.072295,
+            "nrmse": 0.091667,
+            "pearson": 0.590141,
+            "psnr": 22.363432,
+            "ssim": 0.653598,
+            "unc_err_corr": 0.132638
+          }
+        },
+        "topography": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.074214,
+              "coverage_90": 0.931002,
+              "crps": 0.011574,
+              "n": 26,
+              "nmae": 0.015324,
+              "nrmse": 0.022106,
+              "pearson": 0.977073,
+              "psnr": 34.6492,
+              "ssim": 0.906767,
+              "unc_err_corr": 0.391355
+            },
+            "cutoff": {
+              "calib_error": 0.055513,
+              "coverage_90": 0.89057,
+              "crps": 0.067745,
+              "n": 34,
+              "nmae": 0.092333,
+              "nrmse": 0.120347,
+              "pearson": 0.319658,
+              "psnr": 18.590666,
+              "ssim": 0.078679,
+              "unc_err_corr": 0.145783
+            },
+            "dropped_pixels": {
+              "calib_error": 0.079593,
+              "coverage_90": 0.940302,
+              "crps": 0.004753,
+              "n": 26,
+              "nmae": 0.006286,
+              "nrmse": 0.008788,
+              "pearson": 0.996096,
+              "psnr": 42.799696,
+              "ssim": 0.993149,
+              "unc_err_corr": 0.282122
+            },
+            "lakes": {
+              "calib_error": 0.078726,
+              "coverage_90": 0.852479,
+              "crps": 0.026308,
+              "n": 26,
+              "nmae": 0.03546,
+              "nrmse": 0.05019,
+              "pearson": 0.877397,
+              "psnr": 26.968106,
+              "ssim": 0.618099,
+              "unc_err_corr": 0.403573
+            },
+            "random_lines": {
+              "calib_error": 0.110077,
+              "coverage_90": 0.929893,
+              "crps": 0.006523,
+              "n": 26,
+              "nmae": 0.007156,
+              "nrmse": 0.010291,
+              "pearson": 0.994805,
+              "psnr": 41.242848,
+              "ssim": 0.993468,
+              "unc_err_corr": 0.316981
+            },
+            "scan_lines": {
+              "calib_error": 0.065221,
+              "coverage_90": 0.881037,
+              "crps": 0.012112,
+              "n": 26,
+              "nmae": 0.016255,
+              "nrmse": 0.023756,
+              "pearson": 0.976295,
+              "psnr": 33.531998,
+              "ssim": 0.903921,
+              "unc_err_corr": 0.335362
+            }
+          },
+          "overall": {
+            "calib_error": 0.077224,
+            "coverage_90": 0.904214,
+            "crps": 0.021502,
+            "n": 164,
+            "nmae": 0.028802,
+            "nrmse": 0.039247,
+            "pearson": 0.856887,
+            "psnr": 32.963752,
+            "ssim": 0.749014,
+            "unc_err_corr": 0.312529
+          }
+        }
+      },
+      "macro": {
+        "calib_error": 0.062714,
+        "coverage_90": 0.886356,
+        "crps": 0.031069,
+        "nmae": 0.042669,
+        "nrmse": 0.056074,
+        "pearson": 0.770019,
+        "psnr": 29.110151,
+        "ssim": 0.703533,
+        "unc_err_corr": 0.255735
+      }
+    },
+    "trust_the_fill_v3": {
+      "by_dataset": {
+        "afm_height": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.071748,
+              "coverage_90": 0.875474,
+              "crps": 0.00749,
+              "n": 11,
+              "nmae": 0.010305,
+              "nrmse": 0.013996,
+              "pearson": 0.962229,
+              "psnr": 39.987523,
+              "ssim": 0.917225,
+              "unc_err_corr": 0.385189
+            },
+            "cutoff": {
+              "calib_error": 0.074753,
+              "coverage_90": 0.910295,
+              "crps": 0.049299,
+              "n": 14,
+              "nmae": 0.067428,
+              "nrmse": 0.089337,
+              "pearson": 0.48475,
+              "psnr": 21.844269,
+              "ssim": 0.305567,
+              "unc_err_corr": 0.281749
+            },
+            "dropped_pixels": {
+              "calib_error": 0.080404,
+              "coverage_90": 0.902397,
+              "crps": 0.004361,
+              "n": 11,
+              "nmae": 0.005951,
+              "nrmse": 0.008598,
+              "pearson": 0.979937,
+              "psnr": 45.783238,
+              "ssim": 0.983375,
+              "unc_err_corr": 0.404581
+            },
+            "lakes": {
+              "calib_error": 0.080604,
+              "coverage_90": 0.838576,
+              "crps": 0.013916,
+              "n": 11,
+              "nmae": 0.018997,
+              "nrmse": 0.02754,
+              "pearson": 0.859823,
+              "psnr": 33.492945,
+              "ssim": 0.748351,
+              "unc_err_corr": 0.42896
+            },
+            "random_lines": {
+              "calib_error": 0.068892,
+              "coverage_90": 0.898736,
+              "crps": 0.005025,
+              "n": 11,
+              "nmae": 0.006656,
+              "nrmse": 0.009498,
+              "pearson": 0.977591,
+              "psnr": 45.088987,
+              "ssim": 0.986463,
+              "unc_err_corr": 0.315287
+            },
+            "scan_lines": {
+              "calib_error": 0.11084,
+              "coverage_90": 0.905748,
+              "crps": 0.007357,
+              "n": 11,
+              "nmae": 0.009986,
+              "nrmse": 0.014537,
+              "pearson": 0.95289,
+              "psnr": 39.966934,
+              "ssim": 0.91786,
+              "unc_err_corr": 0.471295
+            }
+          },
+          "overall": {
+            "calib_error": 0.081207,
+            "coverage_90": 0.888538,
+            "crps": 0.014575,
+            "n": 69,
+            "nmae": 0.019887,
+            "nrmse": 0.027251,
+            "pearson": 0.869537,
+            "psnr": 37.693983,
+            "ssim": 0.809807,
+            "unc_err_corr": 0.381177
+          }
+        },
+        "kpfm": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.047874,
+              "coverage_90": 0.893387,
+              "crps": 0.024039,
+              "n": 6,
+              "nmae": 0.033749,
+              "nrmse": 0.043853,
+              "pearson": 0.926422,
+              "psnr": 27.240953,
+              "ssim": 0.756759,
+              "unc_err_corr": 0.324586
+            },
+            "cutoff": {
+              "calib_error": 0.033933,
+              "coverage_90": 0.882348,
+              "crps": 0.063402,
+              "n": 7,
+              "nmae": 0.087612,
+              "nrmse": 0.11495,
+              "pearson": 0.197455,
+              "psnr": 18.895056,
+              "ssim": 0.0472,
+              "unc_err_corr": 0.088365
+            },
+            "dropped_pixels": {
+              "calib_error": 0.071887,
+              "coverage_90": 0.824823,
+              "crps": 0.016195,
+              "n": 6,
+              "nmae": 0.022537,
+              "nrmse": 0.028858,
+              "pearson": 0.961758,
+              "psnr": 31.04553,
+              "ssim": 0.950092,
+              "unc_err_corr": 0.139932
+            },
+            "lakes": {
+              "calib_error": 0.053103,
+              "coverage_90": 0.863432,
+              "crps": 0.03821,
+              "n": 6,
+              "nmae": 0.052999,
+              "nrmse": 0.070892,
+              "pearson": 0.718057,
+              "psnr": 23.076105,
+              "ssim": 0.405849,
+              "unc_err_corr": 0.336798
+            },
+            "random_lines": {
+              "calib_error": 0.043425,
+              "coverage_90": 0.85907,
+              "crps": 0.018787,
+              "n": 6,
+              "nmae": 0.025959,
+              "nrmse": 0.034347,
+              "pearson": 0.943572,
+              "psnr": 29.550308,
+              "ssim": 0.957963,
+              "unc_err_corr": 0.207312
+            },
+            "scan_lines": {
+              "calib_error": 0.058967,
+              "coverage_90": 0.841136,
+              "crps": 0.027093,
+              "n": 6,
+              "nmae": 0.037569,
+              "nrmse": 0.048777,
+              "pearson": 0.888901,
+              "psnr": 26.403727,
+              "ssim": 0.725541,
+              "unc_err_corr": 0.181425
+            }
+          },
+          "overall": {
+            "calib_error": 0.051532,
+            "coverage_90": 0.860699,
+            "crps": 0.031288,
+            "n": 37,
+            "nmae": 0.043404,
+            "nrmse": 0.056946,
+            "pearson": 0.772694,
+            "psnr": 26.03528,
+            "ssim": 0.640567,
+            "unc_err_corr": 0.21307
+          }
+        },
+        "pfm_amplitude": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.051411,
+              "coverage_90": 0.893627,
+              "crps": 0.029272,
+              "n": 11,
+              "nmae": 0.040373,
+              "nrmse": 0.056568,
+              "pearson": 0.838064,
+              "psnr": 26.706447,
+              "ssim": 0.742691,
+              "unc_err_corr": 0.393086
+            },
+            "cutoff": {
+              "calib_error": 0.05899,
+              "coverage_90": 0.895218,
+              "crps": 0.066873,
+              "n": 14,
+              "nmae": 0.094188,
+              "nrmse": 0.12143,
+              "pearson": 0.274425,
+              "psnr": 18.73965,
+              "ssim": 0.076561,
+              "unc_err_corr": 0.209397
+            },
+            "dropped_pixels": {
+              "calib_error": 0.057538,
+              "coverage_90": 0.856756,
+              "crps": 0.020462,
+              "n": 11,
+              "nmae": 0.028257,
+              "nrmse": 0.038259,
+              "pearson": 0.939406,
+              "psnr": 31.191776,
+              "ssim": 0.943366,
+              "unc_err_corr": 0.353944
+            },
+            "lakes": {
+              "calib_error": 0.056738,
+              "coverage_90": 0.877288,
+              "crps": 0.044244,
+              "n": 11,
+              "nmae": 0.062345,
+              "nrmse": 0.08083,
+              "pearson": 0.698581,
+              "psnr": 23.855338,
+              "ssim": 0.458648,
+              "unc_err_corr": 0.355417
+            },
+            "random_lines": {
+              "calib_error": 0.048453,
+              "coverage_90": 0.885802,
+              "crps": 0.022266,
+              "n": 11,
+              "nmae": 0.030696,
+              "nrmse": 0.042244,
+              "pearson": 0.926241,
+              "psnr": 30.127843,
+              "ssim": 0.956534,
+              "unc_err_corr": 0.342953
+            },
+            "scan_lines": {
+              "calib_error": 0.052136,
+              "coverage_90": 0.925896,
+              "crps": 0.027453,
+              "n": 11,
+              "nmae": 0.037877,
+              "nrmse": 0.052218,
+              "pearson": 0.888294,
+              "psnr": 28.344781,
+              "ssim": 0.81028,
+              "unc_err_corr": 0.410651
+            }
+          },
+          "overall": {
+            "calib_error": 0.054211,
+            "coverage_90": 0.889098,
+            "crps": 0.035095,
+            "n": 69,
+            "nmae": 0.048956,
+            "nrmse": 0.065258,
+            "pearson": 0.760835,
+            "psnr": 26.494306,
+            "ssim": 0.66468,
+            "unc_err_corr": 0.344241
+          }
+        },
+        "stem": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.030571,
+              "coverage_90": 0.876602,
+              "crps": 0.042902,
+              "n": 9,
+              "nmae": 0.06008,
+              "nrmse": 0.076451,
+              "pearson": 0.652999,
+              "psnr": 23.404101,
+              "ssim": 0.692432,
+              "unc_err_corr": 0.105458
+            },
+            "cutoff": {
+              "calib_error": 0.10385,
+              "coverage_90": 0.80104,
+              "crps": 0.098491,
+              "n": 12,
+              "nmae": 0.131255,
+              "nrmse": 0.167718,
+              "pearson": 0.259111,
+              "psnr": 16.588988,
+              "ssim": 0.261071,
+              "unc_err_corr": 0.285763
+            },
+            "dropped_pixels": {
+              "calib_error": 0.110916,
+              "coverage_90": 0.782971,
+              "crps": 0.043052,
+              "n": 9,
+              "nmae": 0.05911,
+              "nrmse": 0.074423,
+              "pearson": 0.679919,
+              "psnr": 23.788253,
+              "ssim": 0.860993,
+              "unc_err_corr": 0.088735
+            },
+            "lakes": {
+              "calib_error": 0.032759,
+              "coverage_90": 0.907547,
+              "crps": 0.043411,
+              "n": 9,
+              "nmae": 0.060966,
+              "nrmse": 0.076866,
+              "pearson": 0.635651,
+              "psnr": 23.662802,
+              "ssim": 0.501142,
+              "unc_err_corr": 0.126277
+            },
+            "random_lines": {
+              "calib_error": 0.060086,
+              "coverage_90": 0.844058,
+              "crps": 0.042462,
+              "n": 9,
+              "nmae": 0.059487,
+              "nrmse": 0.075132,
+              "pearson": 0.679697,
+              "psnr": 23.626905,
+              "ssim": 0.917534,
+              "unc_err_corr": 0.125971
+            },
+            "scan_lines": {
+              "calib_error": 0.042433,
+              "coverage_90": 0.929449,
+              "crps": 0.045446,
+              "n": 9,
+              "nmae": 0.062871,
+              "nrmse": 0.079408,
+              "pearson": 0.633467,
+              "psnr": 23.109542,
+              "ssim": 0.688419,
+              "unc_err_corr": 0.100633
+            }
+          },
+          "overall": {
+            "calib_error": 0.063436,
+            "coverage_90": 0.856944,
+            "crps": 0.052627,
+            "n": 57,
+            "nmae": 0.072295,
+            "nrmse": 0.091667,
+            "pearson": 0.590141,
+            "psnr": 22.363432,
+            "ssim": 0.653598,
+            "unc_err_corr": 0.138806
+          }
+        },
+        "topography": {
+          "by_group": {
+            "blobs": {
+              "calib_error": 0.076186,
+              "coverage_90": 0.923239,
+              "crps": 0.011622,
+              "n": 26,
+              "nmae": 0.015324,
+              "nrmse": 0.022106,
+              "pearson": 0.977073,
+              "psnr": 34.6492,
+              "ssim": 0.906767,
+              "unc_err_corr": 0.434917
+            },
+            "cutoff": {
+              "calib_error": 0.05344,
+              "coverage_90": 0.895363,
+              "crps": 0.067337,
+              "n": 34,
+              "nmae": 0.092333,
+              "nrmse": 0.120347,
+              "pearson": 0.319658,
+              "psnr": 18.590666,
+              "ssim": 0.078679,
+              "unc_err_corr": 0.18169
+            },
+            "dropped_pixels": {
+              "calib_error": 0.059046,
+              "coverage_90": 0.921079,
+              "crps": 0.004608,
+              "n": 26,
+              "nmae": 0.006286,
+              "nrmse": 0.008788,
+              "pearson": 0.996096,
+              "psnr": 42.799696,
+              "ssim": 0.993149,
+              "unc_err_corr": 0.357384
+            },
+            "lakes": {
+              "calib_error": 0.074417,
+              "coverage_90": 0.864064,
+              "crps": 0.026318,
+              "n": 26,
+              "nmae": 0.03546,
+              "nrmse": 0.05019,
+              "pearson": 0.877397,
+              "psnr": 26.968106,
+              "ssim": 0.618099,
+              "unc_err_corr": 0.464726
+            },
+            "random_lines": {
+              "calib_error": 0.084074,
+              "coverage_90": 0.909895,
+              "crps": 0.005596,
+              "n": 26,
+              "nmae": 0.007156,
+              "nrmse": 0.010291,
+              "pearson": 0.994805,
+              "psnr": 41.242848,
+              "ssim": 0.993468,
+              "unc_err_corr": 0.323257
+            },
+            "scan_lines": {
+              "calib_error": 0.079566,
+              "coverage_90": 0.941707,
+              "crps": 0.01199,
+              "n": 26,
+              "nmae": 0.016255,
+              "nrmse": 0.023756,
+              "pearson": 0.976295,
+              "psnr": 33.531998,
+              "ssim": 0.903921,
+              "unc_err_corr": 0.479171
+            }
+          },
+          "overall": {
+            "calib_error": 0.071121,
+            "coverage_90": 0.909225,
+            "crps": 0.021245,
+            "n": 164,
+            "nmae": 0.028802,
+            "nrmse": 0.039247,
+            "pearson": 0.856887,
+            "psnr": 32.963752,
+            "ssim": 0.749014,
+            "unc_err_corr": 0.373524
+          }
+        }
+      },
+      "macro": {
+        "calib_error": 0.064301,
+        "coverage_90": 0.880901,
+        "crps": 0.030966,
+        "nmae": 0.042669,
+        "nrmse": 0.056074,
+        "pearson": 0.770019,
+        "psnr": 29.110151,
+        "ssim": 0.703533,
+        "unc_err_corr": 0.290164
+      }
+    }
+  },
+  "n_cases_total": 396,
+  "v2_git_ref": "46559c7",
+  "v2_to_v3_summary": {
+    "delta_calib_error": 0.001587,
+    "delta_coverage_90": -0.005455,
+    "delta_crps": -0.000103,
+    "delta_psnr": 0.0,
+    "delta_ssim": 0.0,
+    "delta_unc_err_corr": 0.034429,
+    "v3_modality_ur_wins_vs_baselines": 4
+  }
+}

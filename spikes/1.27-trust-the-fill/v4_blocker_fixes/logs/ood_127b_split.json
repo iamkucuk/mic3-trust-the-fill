@@ -1,0 +1,1852 @@
+{
+ "disjointness": [
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0017",
+   "max_fft_ncc": 0.880227247052946,
+   "max_pixel_ncc": 0.9248801707294824,
+   "scan_id": "dtm_PMN28Pt0000_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0006",
+   "argmax_pixel": "pfm_amplitude_0006",
+   "max_fft_ncc": 0.7083269691178271,
+   "max_pixel_ncc": 0.9629733332748986,
+   "scan_id": "dtm_PMN28Pt0000_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.8424217456735297,
+   "max_pixel_ncc": 0.8217182435741321,
+   "scan_id": "dtm_PMN28Pt0001_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0018",
+   "argmax_pixel": "pfm_amplitude_0018",
+   "max_fft_ncc": 0.6941438555264297,
+   "max_pixel_ncc": 0.8948168465741758,
+   "scan_id": "dtm_PMN28Pt0001_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.8415097199421142,
+   "max_pixel_ncc": 0.874328889679433,
+   "scan_id": "dtm_PMN28Pt0002_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0008",
+   "argmax_pixel": "pfm_amplitude_0008",
+   "max_fft_ncc": 0.9662830520528216,
+   "max_pixel_ncc": 0.9793687784255156,
+   "scan_id": "dtm_PMN28Pt0002_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.6902949681664722,
+   "max_pixel_ncc": 0.7216404827732299,
+   "scan_id": "dtm_PTO_Funakubo0001_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0007",
+   "argmax_pixel": "pfm_amplitude_0007",
+   "max_fft_ncc": 0.8284584313724266,
+   "max_pixel_ncc": 0.8582939669081693,
+   "scan_id": "dtm_PTO_Funakubo0001_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.7531336970645033,
+   "max_pixel_ncc": 0.7834445486519357,
+   "scan_id": "dtm_PTO_Funakubo0002_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0004",
+   "argmax_pixel": "pfm_amplitude_0004",
+   "max_fft_ncc": 0.8055257882123765,
+   "max_pixel_ncc": 0.9019982277419623,
+   "scan_id": "dtm_PTO_Funakubo0002_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0015",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.7280101154268914,
+   "max_pixel_ncc": 0.8656613061185293,
+   "scan_id": "dtm_PTO_Funakubo0003_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0002",
+   "argmax_pixel": "pfm_amplitude_0002",
+   "max_fft_ncc": 0.8530988998529723,
+   "max_pixel_ncc": 0.8885074469163576,
+   "scan_id": "dtm_PTO_Funakubo0003_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0003",
+   "argmax_pixel": "afm_height_0003",
+   "max_fft_ncc": 0.7514275824196472,
+   "max_pixel_ncc": 0.7589921563713784,
+   "scan_id": "dtm_PTO_Funakubo0004_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0011",
+   "argmax_pixel": "pfm_amplitude_0011",
+   "max_fft_ncc": 0.8787254830661659,
+   "max_pixel_ncc": 0.9617892247791004,
+   "scan_id": "dtm_PTO_Funakubo0004_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0012",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.6280324049453458,
+   "max_pixel_ncc": 0.737525606021681,
+   "scan_id": "dtm_PTO_Funakubo0005_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0005",
+   "argmax_pixel": "pfm_amplitude_0005",
+   "max_fft_ncc": 0.8232384933843263,
+   "max_pixel_ncc": 0.9299380854259018,
+   "scan_id": "dtm_PTO_Funakubo0005_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.7194424515016439,
+   "max_pixel_ncc": 0.693052719664976,
+   "scan_id": "dtm_PTO_Funakubo0006_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0001",
+   "argmax_pixel": "pfm_amplitude_0001",
+   "max_fft_ncc": 0.9504900348207332,
+   "max_pixel_ncc": 0.9805058675217078,
+   "scan_id": "dtm_PTO_Funakubo0006_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0015",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.7120895456760945,
+   "max_pixel_ncc": 0.8482896206456634,
+   "scan_id": "dtm_PTO_Funakubo0007_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0019",
+   "argmax_pixel": "pfm_amplitude_0019",
+   "max_fft_ncc": 0.8769067227835066,
+   "max_pixel_ncc": 0.9041083583509578,
+   "scan_id": "dtm_PTO_Funakubo0007_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0000",
+   "max_fft_ncc": 0.6715221116214216,
+   "max_pixel_ncc": 0.8066863351732834,
+   "scan_id": "dtm_PZT_final0001_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0010",
+   "argmax_pixel": "pfm_amplitude_0010",
+   "max_fft_ncc": 0.8168625303923359,
+   "max_pixel_ncc": 0.9080569082898813,
+   "scan_id": "dtm_PZT_final0001_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0012",
+   "max_fft_ncc": 0.7838830455699091,
+   "max_pixel_ncc": 0.7704154220774473,
+   "scan_id": "dtm_PZT_final0002_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0015",
+   "argmax_pixel": "pfm_amplitude_0015",
+   "max_fft_ncc": 0.9557387311281741,
+   "max_pixel_ncc": 0.9617587731111803,
+   "scan_id": "dtm_PZT_final0002_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0004",
+   "argmax_pixel": "stem_0004",
+   "max_fft_ncc": 0.7733089181472111,
+   "max_pixel_ncc": 0.7714076401192489,
+   "scan_id": "dtm_PZT_final0003_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0012",
+   "argmax_pixel": "pfm_amplitude_0012",
+   "max_fft_ncc": 0.750517522413141,
+   "max_pixel_ncc": 0.9616339233367893,
+   "scan_id": "dtm_PZT_final0003_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0019",
+   "argmax_pixel": "afm_height_0019",
+   "max_fft_ncc": 0.9338840317796716,
+   "max_pixel_ncc": 0.9649284105640525,
+   "scan_id": "dtm_PZT_thick0004_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0009",
+   "argmax_pixel": "pfm_amplitude_0009",
+   "max_fft_ncc": 0.9050350024001006,
+   "max_pixel_ncc": 0.9163144956319182,
+   "scan_id": "dtm_PZT_thick0004_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0019",
+   "argmax_pixel": "afm_height_0004",
+   "max_fft_ncc": 0.9199608443452789,
+   "max_pixel_ncc": 0.9616294076698728,
+   "scan_id": "dtm_PZT_thick0006_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "pfm_amplitude_0000",
+   "argmax_pixel": "pfm_amplitude_0000",
+   "max_fft_ncc": 0.7133337268417759,
+   "max_pixel_ncc": 0.9096329981754313,
+   "scan_id": "dtm_PZT_thick0006_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0005",
+   "argmax_pixel": "afm_height_0009",
+   "max_fft_ncc": 0.4569037868850281,
+   "max_pixel_ncc": 0.368273572216233,
+   "scan_id": "dtm_PZT_thick0009_afm_height",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0014",
+   "max_fft_ncc": 0.5503452232240834,
+   "max_pixel_ncc": 0.5041697712650904,
+   "scan_id": "dtm_PZT_thick0009_pfm_amplitude",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.7455439921642935,
+   "max_pixel_ncc": 0.8586084341336795,
+   "scan_id": "dtm_stm_0",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.7476734267830396,
+   "max_pixel_ncc": 0.8602267969777646,
+   "scan_id": "dtm_stm_1",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.746006574134503,
+   "max_pixel_ncc": 0.8584876473279865,
+   "scan_id": "dtm_stm_2",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "afm_height_0005",
+   "max_fft_ncc": 0.8011508273750623,
+   "max_pixel_ncc": 0.4759135344948237,
+   "scan_id": "sicm_img_00",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "afm_height_0018",
+   "max_fft_ncc": 0.6976033069057899,
+   "max_pixel_ncc": 0.4456940939714478,
+   "scan_id": "sicm_img_01",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.7276482561933859,
+   "max_pixel_ncc": 0.4319979770686983,
+   "scan_id": "sicm_img_02",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "afm_height_0016",
+   "max_fft_ncc": 0.6706341962437572,
+   "max_pixel_ncc": 0.3533760725376172,
+   "scan_id": "sicm_img_03",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "afm_height_0016",
+   "max_fft_ncc": 0.6568237007953177,
+   "max_pixel_ncc": 0.32653380205063903,
+   "scan_id": "sicm_img_04",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.6678401962849243,
+   "max_pixel_ncc": 0.3258078247268952,
+   "scan_id": "sicm_img_05",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.6852394946432462,
+   "max_pixel_ncc": 0.3318679245693186,
+   "scan_id": "sicm_img_06",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.6420123484678866,
+   "max_pixel_ncc": 0.29603962900741265,
+   "scan_id": "sicm_img_07",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0007",
+   "max_fft_ncc": 0.8210846677191629,
+   "max_pixel_ncc": 0.5569356148407671,
+   "scan_id": "sicm_img_08",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0017",
+   "max_fft_ncc": 0.7132578670181094,
+   "max_pixel_ncc": 0.7682892826168,
+   "scan_id": "sicm_img_09",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "stem_0011",
+   "max_fft_ncc": 0.7061328944921887,
+   "max_pixel_ncc": 0.6448533419536917,
+   "scan_id": "sicm_img_10",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.4912418335828199,
+   "max_pixel_ncc": 0.5009058525463105,
+   "scan_id": "sicm_img_11",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "stem_0011",
+   "max_fft_ncc": 0.5858236920278634,
+   "max_pixel_ncc": 0.4896503589986422,
+   "scan_id": "sicm_img_12",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0017",
+   "max_fft_ncc": 0.623288990942912,
+   "max_pixel_ncc": 0.4272847429584982,
+   "scan_id": "sicm_img_13",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0014",
+   "argmax_pixel": "afm_height_0020",
+   "max_fft_ncc": 0.4810092968094317,
+   "max_pixel_ncc": 0.3777216314449873,
+   "scan_id": "sicm_img_14",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "topography_0043",
+   "argmax_pixel": "stem_0014",
+   "max_fft_ncc": 0.5117999527083655,
+   "max_pixel_ncc": 0.40637052717716504,
+   "scan_id": "sicm_img_15",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.7866353911334434,
+   "max_pixel_ncc": 0.609638003269419,
+   "scan_id": "sicm_img_16",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.7656970024515686,
+   "max_pixel_ncc": 0.6489077156235933,
+   "scan_id": "sicm_img_17",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.7439131850447812,
+   "max_pixel_ncc": 0.6322665693658016,
+   "scan_id": "sicm_img_18",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "afm_height_0005",
+   "max_fft_ncc": 0.725132407323992,
+   "max_pixel_ncc": 0.461069994406562,
+   "scan_id": "sicm_img_19",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.7620751147481559,
+   "max_pixel_ncc": 0.6220354813539407,
+   "scan_id": "sicm_img_20",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "topography_0044",
+   "max_fft_ncc": 0.7309990679214868,
+   "max_pixel_ncc": 0.5004779454616375,
+   "scan_id": "sicm_img_21",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "topography_0011",
+   "argmax_pixel": "topography_0011",
+   "max_fft_ncc": 0.5642681227909563,
+   "max_pixel_ncc": 0.44123273352799575,
+   "scan_id": "sicm_img_22",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "topography_0011",
+   "argmax_pixel": "afm_height_0005",
+   "max_fft_ncc": 0.5367652117067041,
+   "max_pixel_ncc": 0.4195520091184706,
+   "scan_id": "sicm_img_23",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0008",
+   "argmax_pixel": "stem_0008",
+   "max_fft_ncc": 0.7932441500678881,
+   "max_pixel_ncc": 0.7759673093931859,
+   "scan_id": "sicm_img_24",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0020",
+   "argmax_pixel": "afm_height_0020",
+   "max_fft_ncc": 0.7311697553983834,
+   "max_pixel_ncc": 0.7327147917279367,
+   "scan_id": "sicm_img_25",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0020",
+   "max_fft_ncc": 0.7361899217099495,
+   "max_pixel_ncc": 0.6828946247993946,
+   "scan_id": "sicm_img_26",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "afm_height_0017",
+   "argmax_pixel": "afm_height_0020",
+   "max_fft_ncc": 0.7361899217099495,
+   "max_pixel_ncc": 0.6828946247993946,
+   "scan_id": "sicm_img_27",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.5823112749594994,
+   "max_pixel_ncc": 0.7569159798423679,
+   "scan_id": "sicm_img_28",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.6964046286917454,
+   "max_pixel_ncc": 0.8234268878657022,
+   "scan_id": "sicm_img_29",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.628805576303864,
+   "max_pixel_ncc": 0.8157345055522215,
+   "scan_id": "sicm_img_30",
+   "sha_match": 0
+  },
+  {
+   "argmax_fft": "stem_0017",
+   "argmax_pixel": "stem_0017",
+   "max_fft_ncc": 0.7122643776186445,
+   "max_pixel_ncc": 0.8177065629882809,
+   "scan_id": "sicm_img_31",
+   "sha_match": 0
+  }
+ ],
+ "disjointness_threshold": 0.9,
+ "dtmicroscope_commit": "17245ba6df4299aa3f13e2a8f33d9ba48a8000b4",
+ "dtmicroscope_license": "MIT (pycroscopy/DTMicroscope LICENSE, Copyright (c) 2024 DTMicroscope)",
+ "dtmicroscope_source_sha256": {
+  "DTMicroscope/test/datasets/dset_spm1.h5": "f4b63504d6a5d18d437c75bf06b94555904e92d29f2601f75b59a9969527aa0b",
+  "data/AFM/BEPS_PTO_50x50.h5": "6aebbfd6639c4fc3670228899ef7af7965a41decacedfb8db0c6ecd46d095055",
+  "data/AFM/PMN28Pt0000.h5": "7dbb2349d655d42e4df0b940d095695468c44116f142910aa0d71768da9886c9",
+  "data/AFM/PMN28Pt0001.h5": "cbf63a85d4516515f765871d653599ed7278ce081a0dddbbd08f01279fdb0cb2",
+  "data/AFM/PMN28Pt0002.h5": "b955311f22dd36a1d065a47fb7c3b4373bd0e58ee152edd1415ecd40e11acf2f",
+  "data/AFM/PTO_Funakubo0001.h5": "cff848489951628f223146aa035da55a4169c4e96098b54370afff78be828afc",
+  "data/AFM/PTO_Funakubo0002.h5": "28a20ef58731c1b7e010d62466b9f3f1159256b2d8bd70b0fdf24294c0b016bd",
+  "data/AFM/PTO_Funakubo0003.h5": "2ebd233bbc42e88d84923374ab228ced484c8a8ac58490a7685902088f3c62c9",
+  "data/AFM/PTO_Funakubo0004.h5": "1aeb74cce25a9f6111c3f7d9fea3a877724698d696153e180672ef605c159a1f",
+  "data/AFM/PTO_Funakubo0005.h5": "3f934413158c728f8d8d2f10f2bf132878e1428972a439692c1b83f8f5b87922",
+  "data/AFM/PTO_Funakubo0006.h5": "458cab9d23d49ad7cb4452fb24ef44b1780cbf1923dbc052acc35c0b41da7566",
+  "data/AFM/PTO_Funakubo0007.h5": "04261a507a07ec9f7109763f049c0590db7e11a22462ded18f8464f7931413c7",
+  "data/AFM/PZT_final0001.h5": "3a85c4852f046bb514e75ce0f890775260a01c5f518231d6b1c30e9c28dd5ba0",
+  "data/AFM/PZT_final0002.h5": "b7dfe86ad966804db5c4043db48178ef81e4b2a375d64111307a6bfce4c01029",
+  "data/AFM/PZT_final0003.h5": "ca8625c0a2762fac3789eab2702cf965262028255da3e94151cb2aee80e8b8a5",
+  "data/AFM/PZT_thick0004.h5": "cfd1dead90d2074ceb46238ad02dd435bb4ba0e34a9e1420b348b591a9e49c07",
+  "data/AFM/PZT_thick0006.h5": "8f29f43ab4e93ca0aa2474fabe31f22949b322a70272a1c256174529c7a24a7b",
+  "data/AFM/PZT_thick0009.h5": "bc24a928df79c004bc7b17066d6f89ae7acb286e28a2f5784d04708a193fcf90",
+  "data/STM/stm_datasets.h5": "892fe71a39154f1073ee690168a400b19b9096cd8821c54eb37ce18d8bca4db6",
+  "data/STM/stm_datasets_new.h5": "5c5b3da9b54c3d0249f451f2d2c104ee1ecc6f1406dbc090f902b04924cd7618"
+ },
+ "excluded": [
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0000_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0000_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0001_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0001_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0002_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PMN28Pt0002_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0001_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0001_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0002_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0002_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0003_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0003_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0004_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0004_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0005_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0005_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0006_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0006_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0007_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PTO_Funakubo0007_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0001_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0001_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0002_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0002_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0003_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_final0003_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0004_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0004_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0006_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0006_pfm_amplitude"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0009_afm_height"
+  },
+  {
+   "reason": "DTMicroscope AFM/PFM collection overlaps challenge inputs (NCC + visual check)",
+   "scan_id": "dtm_PZT_thick0009_pfm_amplitude"
+  },
+  {
+   "reason": "duplicate of sicm_img_26 (NCC 1.0000)",
+   "scan_id": "sicm_img_27"
+  }
+ ],
+ "expected_routes": {
+  "cutoff_22": [
+   "cutoff"
+  ],
+  "elliptical_voids": [
+   "lakes",
+   "blobs"
+  ],
+  "mnar_sigmoid_20": [
+   "dropped_pixels",
+   "random_lines",
+   "blobs",
+   "lakes"
+  ],
+  "tilted_dropouts_35": [
+   "random_lines",
+   "lakes",
+   "blobs"
+  ]
+ },
+ "mask_kinds": [
+  "tilted_dropouts_35",
+  "elliptical_voids",
+  "cutoff_22",
+  "mnar_sigmoid_20"
+ ],
+ "scans": [
+  {
+   "dataset_path": "/Image_Dataset_0/Channel_0/Raw_Data/Raw_Data",
+   "group": "stm_z",
+   "label_atomic_lattice": 1,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.220703125,
+     "sha256": "00ed16f93a52ed704b898a5c276d07bed2ed2479399ab6e74c5522a416aa4dba"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25034332275390625,
+     "sha256": "78b7caca41a296b7fd1ecc2cc0438fd459f9f11b35ccba0be603c2243f9e198d"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19963455200195312,
+     "sha256": "afa8dd2752c54b6f63883ac2aeaa8e59b0fc6e3c61bfb647512ef103fd044f3c"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3566474914550781,
+     "sha256": "a7fb0225d39bf69d71fe5c4a6ab0a3c481461bb574768ba3cb2db8e5c4856fac"
+    }
+   },
+   "quantity": "Z",
+   "scan_id": "dtm_stm_0",
+   "shape": [
+    512,
+    512
+   ],
+   "source": "DTMicroscope",
+   "source_file": "data/STM/stm_datasets.h5",
+   "truth_sha256": "7f2072ce52d84f92664dab21b82b7df4b633b8b89653cc03b5584c830da05357",
+   "units": "m"
+  },
+  {
+   "dataset_path": "/Image_Dataset_1/Channel_0/Raw_Data/Raw_Data",
+   "group": "stm_z",
+   "label_atomic_lattice": 1,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.220703125,
+     "sha256": "00ed16f93a52ed704b898a5c276d07bed2ed2479399ab6e74c5522a416aa4dba"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2508811950683594,
+     "sha256": "7f4b77068af75649100128134dbfee5c1756000079bf220de54038ef0a126472"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19986724853515625,
+     "sha256": "3013de2d8aeca6856151e70356d1fba34d9e4336344807d5d0801770f3384305"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3541145324707031,
+     "sha256": "e0ca66d67b19089e1349fe6ad5ed7a3d9e0bda1e42d189c2494d3d5002be0d50"
+    }
+   },
+   "quantity": "Z",
+   "scan_id": "dtm_stm_1",
+   "shape": [
+    512,
+    512
+   ],
+   "source": "DTMicroscope",
+   "source_file": "data/STM/stm_datasets.h5",
+   "truth_sha256": "6dd1fb9373f85ec0506337c496b284f88c3f67bae729ca8132fb365d744d0aaf",
+   "units": "m"
+  },
+  {
+   "dataset_path": "/Image_Dataset_2/Channel_0/Raw_Data/Raw_Data",
+   "group": "stm_z",
+   "label_atomic_lattice": 1,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.220703125,
+     "sha256": "00ed16f93a52ed704b898a5c276d07bed2ed2479399ab6e74c5522a416aa4dba"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25006103515625,
+     "sha256": "757032491c13ab138245b9b5230748306483d7c3a846890d4ea4aa9ef2ee94ec"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19922637939453125,
+     "sha256": "b398f757ec4d23bda8dd456c3b369b6367f9e7b1fb2fe1e5ef90283aecd44987"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35062408447265625,
+     "sha256": "17d501f22d78364fc706c8d8910d3c3651686768a748cad400014ceb30febdd5"
+    }
+   },
+   "quantity": "Z",
+   "scan_id": "dtm_stm_2",
+   "shape": [
+    512,
+    512
+   ],
+   "source": "DTMicroscope",
+   "source_file": "data/STM/stm_datasets.h5",
+   "truth_sha256": "36dda410f9e9e39f4f12c62c23bf4c1613c1ea477efcd1d20bc2d9e4c087539c",
+   "units": "m"
+  },
+  {
+   "dataset_path": "img_00",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2523166666666667,
+     "sha256": "d3ce73e435a53ed84415e729e56d0afade23d7fd59f6b1bfea7e149076c9b0db"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19958333333333333,
+     "sha256": "80e1951b57da5eaa7f287da7a714e3d59d491c8c14181d7f7b608be61f14358c"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3554,
+     "sha256": "2655a15101d938434de2ad04644ae529125b7a3c6aeb6a2da0b5afbc82bb8532"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_00",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_10-21-51__0255start.gwy16bit.png",
+   "truth_sha256": "10e0feeb4154f558b0f7889560f666d8a8664982ea482bb446eb98217c92f783",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_01",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25378333333333336,
+     "sha256": "78b27f7a6a5f3dd3f725556dfb6aae875f911bb4bd8f0cdfaa630803c8bb96b2"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19991666666666666,
+     "sha256": "4ce4b16611540e72187f4e99a548cf9b36ac061c17d5ed7300f061d488d7057d"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35763333333333336,
+     "sha256": "0aeaa044f1c13479263047777a1166fed7063d7c42106e89a822a255100e00f0"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_01",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_11-36-51__0264.gwy16bit.png",
+   "truth_sha256": "c7e2b4cfbc0ff2eabd6d1901b5f04d12f5f093ba3b14702446fb17e634e17760",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_02",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25011666666666665,
+     "sha256": "c36331abb1111ad01dc743272939860c75a866ecd3a7059b39b5be555a31b603"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19943333333333332,
+     "sha256": "c3692140ad5633386d1e6d56e9f59b89c3a1741afa339f15c979d7d07ed4525a"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36515,
+     "sha256": "5e6f92f6df17731cce2f9ebeac53f2dabd6f8c03d92ba9d19326bf2c058a2e4c"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_02",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_13-00-11__0274.gwy16bit.png",
+   "truth_sha256": "3fbb3ad4efaeb3eed8ce5e4cad56c7fcb901a645c088946cfb39e27f96c195c9",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_03",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25065,
+     "sha256": "5a7d28f2beacd73e5a3887af7579adf20c81990207500da3f2b01abb726a40f2"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20035,
+     "sha256": "cbbb5f5e7dcba1554e156b4039ece806223500b7c9465636e5ff1318fc284907"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.353,
+     "sha256": "1b3c144f24df0b7d4868288538702a859dcef9adb83dd7acec754ba8221bb807"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_03",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_14-15-11__0283.gwy16bit.png",
+   "truth_sha256": "9cd497e8428a001a2edcffac2a8da8c5f5fcb6e4c86ebccc4814a6b972cf3321",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_04",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2508,
+     "sha256": "3ffeb1a38480aa7865ea38699188051ceaf9c2e8ec88386be32f74dd366d94ad"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20013333333333333,
+     "sha256": "6c557cd24fc09238dadd258dda0be9df49aaba72a6a00baf7322842ca8a6d514"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3587,
+     "sha256": "112da3929f249440b5894921c91fde16801deae62ad7619c07345d6bdd0923d4"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_04",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_15-13-31__0290.gwy16bit.png",
+   "truth_sha256": "bac40256483ce5ef514268b9a2b019582eb4dd05097c2d2fc30d97d447140c3e",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_05",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2518166666666667,
+     "sha256": "69ff7fca8f7759dee943e5bb0d2f0e1d28d65b20685c0d3a470c46c0453f06a8"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19973333333333335,
+     "sha256": "4734b77ae51c04d3da6d28b751c5df946437bc2d4849402d231b7f660f2fa179"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36065,
+     "sha256": "71bf28ebff233ea89d445ebe9263d4c71072025c1a7a107c27f881d72ed863de"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_05",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_16-11-52__0297.gwy16bit.png",
+   "truth_sha256": "281ef8ba4bad98e0af0d380fe349b779b1ab2485d6bc045eae4268f9aff04489",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_06",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25066666666666665,
+     "sha256": "8eb9fcba2981c494e7ca2b3cfddc34037b3dd36537cda9e51ba68a42a9c49e7d"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1999,
+     "sha256": "ece74c9c28959dda0cec1ab079532a8cc776e3532a4e4ab25809b91728fcfba1"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35815,
+     "sha256": "190b521b6005e9ab4f4f3f06f7e27c51c31845c38f1e82f7628733f4d82a8b18"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_06",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_17-01-52__0303.gwy16bit.png",
+   "truth_sha256": "383ce8b6646e8a355b68c83660c9e3ab19b6f90876a12a6c3ee7a94a4da6837c",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_07",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25115,
+     "sha256": "582a1b99ecb5b90bdde48dd5d694cef3dceb829ee475f750303a8c6599cccd44"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20003333333333334,
+     "sha256": "fee07480d0cd5cc8cf08ff08516ec297f88f1d1962f3d620b4087c97399b4413"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35596666666666665,
+     "sha256": "0673c3da73827cf483234cc73bcbfdd172f94f88c04e1fd7c08b9760323c0a63"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_07",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2020-06-04_17-51-52__0309.gwy16bit.png",
+   "truth_sha256": "9fc476195e15ef2d4b463d3e37e818bab7173ea1373c00fd03fb78853d6ec2d1",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_08",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25005,
+     "sha256": "57bee9154b7019b2a7c07511af576f8c02a360103a962b18a40472eff535c9a7"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1985,
+     "sha256": "35169a9f8ba3dfa46adde239708a3abce2c81959dea39b9e8a18921d10dedc85"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35515,
+     "sha256": "c92a4281e0914f78024a8ce5eaa3e72bb0abde4255680a9989a7d5d2214fc2f7"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_08",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "002.gwy (2).tiff",
+   "truth_sha256": "852fe6d61f4a2e251b1a86b415f0a76495d268905a25480589c0fd432eac216d",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_09",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2514,
+     "sha256": "0a6252b20b3d58f21f955d1bf553ccc00316d201737bfb43b8b3af057c81c503"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19891666666666666,
+     "sha256": "df423f952e17e194f91084a029d71dfb495b946fbe4f33b84bbe301d22d6eedf"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36145,
+     "sha256": "0078efe395409b9c7af02e51b002a40cd7e6150cd13481162351711bc08a2227"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_09",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "009.gwy (2).tiff",
+   "truth_sha256": "c9c431148b8b7ee1369e5770c1359664cd4c264ed54ea7a31b6a8314443fbd09",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_10",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25348333333333334,
+     "sha256": "ab53a6a65f6cef833df4fa71eb2df04cc9ff38eb4d66333cb000838651a279df"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19953333333333334,
+     "sha256": "c3302a0bc25c244593bf30ed08755fe40e46d8f14c0e72a886a4b176af8c0105"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35965,
+     "sha256": "8945da84a5084933cccabd9ebbc0c02bea6662a57f531f21a0317504a13e1006"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_10",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "015.gwy (2).tiff",
+   "truth_sha256": "a46f0181b6a04ad473ad38f11b347d8d9c181261c11ce9cf85e02217d9f94c82",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_11",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25206666666666666,
+     "sha256": "1289a2a44361d7e9ab320d6aea610fe84e79d1780769a68b42bc3505beba752a"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1989,
+     "sha256": "a3df92fa959a51e538bfa0c8ebfbae8f8e327044b77bcbc69b8bed1ee720ce87"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36756666666666665,
+     "sha256": "972f203ce23be48118620b269b609c1508ce692c7062daedcae8f9f0010a63fe"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_11",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "024.gwy (2).tiff",
+   "truth_sha256": "b0447c5f701d81e008ba0f554ddb1faae33653d9c48068225a895c90bb02c889",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_12",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25203333333333333,
+     "sha256": "75b1cbb108fcb646c544a254f2cf647768333e93746bc90be8eadfd0baa30651"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20053333333333334,
+     "sha256": "f2b1808ce06d30bf9233be84c4ec893a7362bbd6ad72ff4fb13374f1c3659f4a"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3524833333333333,
+     "sha256": "11fb1cee1efbb74e754147692cca8276000d0ad4656e8ac75dbcb2e6e611e1d9"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_12",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "031.gwy (2).tiff",
+   "truth_sha256": "055112d0ce696a0d4ba7b74337fff7dda4835353121af57ac33a2cc0b45818f5",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_13",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25101666666666667,
+     "sha256": "b8490657ca56120f69c514b76bc1a27d51271b6f103a185e5ac44c41bd600417"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20023333333333335,
+     "sha256": "9b884b490db4c5ef45c53578d5518420b1b1849f1e78bdc26bf25729e3b06577"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36083333333333334,
+     "sha256": "9d4ae1ae21d95071753ecf22e0fa73bc47772dacc8e8d07a87aca6d26d97b382"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_13",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "038.gwy (2).tiff",
+   "truth_sha256": "22db18b11fefdca31395e75d3ad442fe4d437ba07d50896e407a41a0f0f35a3c",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_14",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25216666666666665,
+     "sha256": "0b09a7c393a7c48ea75667207eaa831b8d6b9f330f66627cf77c0acfd19ebb47"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20063333333333333,
+     "sha256": "b10eb06ff0c14268619de34262827001cdc13c28c8ed2e675f56278ca7dc5ee1"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.36611666666666665,
+     "sha256": "446fe2ad150dd1883c153ffbdd9e20de67bb37b0c066058ff30ba5630033f36c"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_14",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "045.gwy (2).tiff",
+   "truth_sha256": "edc547666224a7972d9281472e0ce7310b7edd392b126df1b4f6159f1745e62f",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_15",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.22,
+     "sha256": "bf618042916472b78a34a053ff55e5b78bce6d1a5f40d8b5207803db8fc4e31e"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25033333333333335,
+     "sha256": "66b804077c887bce162bb0a3d862cc3e5a62f2fa849f9f590721190e00f28127"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.20041666666666666,
+     "sha256": "ca3c5094d05b2704798874b62f86daad5db3cb9be22012273cf113e8b843998e"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35875,
+     "sha256": "637796e0a5790ccb0ceceaa0329f14c94cb2cf3e2afd8d7fe2131816019c17ca"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_15",
+   "shape": [
+    200,
+    300
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "052.gwy (2).tiff",
+   "truth_sha256": "2c21504b034ee50c1bed534afd72cf853904622ab74c51aac420649a51ab40fe",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_16",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2528533935546875,
+     "sha256": "814739fad5491f44cffcdc3eb16c5586d720ccdafce9d4b01db05d3dfaf9392f"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.2010650634765625,
+     "sha256": "fe923f6ac7f9a03f4f681890cf2a62a37d06f9412a93ae0acca1bf4b445dba7c"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3571929931640625,
+     "sha256": "c86e03d60515600b66e6d46e3372bb21b07b9bc0cb43d3d41f7d40f502675b4e"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_16",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "02.gwy.tiff",
+   "truth_sha256": "32f14e367f18908049579018b29c362a507bfeeecb958738adc24bbcbb2b4f35",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_17",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.251312255859375,
+     "sha256": "fef10bbd79a6d50b6ff9c367429a146227744b503f0518d99194adcce884d558"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1986541748046875,
+     "sha256": "79fe3837b2c26688ae957a7c4928e4c6a4585d4ced4c8e1e65d2f284d5b2ec71"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.355072021484375,
+     "sha256": "cf1a58fdd26592b27dc98a2df4defe9ae091fa4da127a6120a62035f0774f17d"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_17",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "06.gwy.tiff",
+   "truth_sha256": "144af46b94d69eac9b3c09029af085979f82ece34c3dad1764bdfe455f9226d7",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_18",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.253082275390625,
+     "sha256": "d0c1974eda83d9027d10ed7f4d33e7ddce51013a8339f018f857c13b1951b68d"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.200347900390625,
+     "sha256": "458da01f5daadcf09eeb7a1630d5d8b99d74d2e7084e37e5a00dd25438251155"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3507537841796875,
+     "sha256": "f1d5a9c6ca6cea7b95b46527029a987644e05dca9498d408b63524520ac6b52a"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_18",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "10.gwy.tiff",
+   "truth_sha256": "def33d5bd044719feae31eaedb0ecb4fe88c85f8d739ea7242426d9b12c95684",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_19",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25341796875,
+     "sha256": "07b8625c2abbf7eb7ae3b3592fde46a720d35cb9b9cad25708c2bbf1a0a1e1ad"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.19970703125,
+     "sha256": "77fb3f669148a60d1752921ae9c07ac0315e051e3fe4d680203ad3da3e788be0"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.350250244140625,
+     "sha256": "f6fb86ba6be9b3a337583672162f5a6eb46ff1ea0986d54469c3b10c64d7495a"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_19",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "15.gwy.tiff",
+   "truth_sha256": "aa9b4c4abebc2d4889be8240f88dbd61e31230a13891c5ee985f9768a2d4de50",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_20",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.25189208984375,
+     "sha256": "1939e151e0caa2e2e4817fecb040938002f830f85a7fd198d9f8a47b9b78d8ab"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.199493408203125,
+     "sha256": "ba6ac7fd194b0f33e7d3a20514fb06f3cd2105ed7f570c966c30969b3b9a204b"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.364654541015625,
+     "sha256": "5f44906394bd18d953092a7b088620d17dd6da88ca72bdfc5ac8f815e0b44f8b"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_20",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "18.gwy.tiff",
+   "truth_sha256": "370e2afb67c2a2ea3c885c611d66573bb7a4a00c9381577c78e1aab86b60085a",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_21",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2508544921875,
+     "sha256": "f81d6ff634103cdc582c4fa2bfb22bb2fa66b5cd42c81742352a04df7592768b"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.200347900390625,
+     "sha256": "5e970e3b55b4e5c16fcc35b831b5f660e43294eba13e0177802834474233ddc9"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3528900146484375,
+     "sha256": "5efba8dafe4fc81d4e04ba6036bae396e8d8d183eac78a8b079d1f03b7dfd337"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_21",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "23.gwy.tiff",
+   "truth_sha256": "16c360868aa725293847d6e3f2347c56c213088e41cfcb5227f8c54f474ff816",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_22",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2527313232421875,
+     "sha256": "168950eedf326b163441b326a221ab7b23f22f569cfd746cd686a1421a9062db"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.2011871337890625,
+     "sha256": "1d0d8ce6455b1e6ef34ed0ca1de333789dd1710ccbd92eea26eb192f32b0144f"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3515472412109375,
+     "sha256": "3d254149617d13250135c71b47c417fd6cd079d2983d338f6cc8c3aea0a3dae1"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_22",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "28.gwy.tiff",
+   "truth_sha256": "54a27855672e3c7b1f37bd9ce33f28ff071a0e9766b0666d91174b6fbb3515f5",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_23",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2509613037109375,
+     "sha256": "19de9756528b41d8353c84fdfe68f189b35e96a02ad1138c9680a28312677ea4"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1994781494140625,
+     "sha256": "68303c9b7484c74dd7e8ed2ff2d1e912975eaaa8b0a433224163179927fada57"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.352447509765625,
+     "sha256": "e98ec67abc732703220b199e4575afafddea76efe00c035db86e8abdf82553d1"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_23",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "33.gwy.tiff",
+   "truth_sha256": "aebd1ceebaf7780f8606159fefbc52e47aca0633df74ce9f1e0c15675832fd9d",
+   "units": "counts (uint16)"
+  },
+  {
+   "dataset_path": "img_24",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.252655029296875,
+     "sha256": "6acfacd8c3c929e608d219763696c65530f73e66e65f5fb3d39ec6b5fdd3f6e9"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.198699951171875,
+     "sha256": "355bb499b0ef8dd772dca1405be46406ef7128b2470b86d418daf27b9428fa33"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.356109619140625,
+     "sha256": "629d88b156e62202f661787f96ac141f8adf61da70c61d5271c580181289b299"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_24",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-13_17-53-09__0007r.tiff",
+   "truth_sha256": "948451dad3894e7c09f64ab3af2ff1b57289c980ce0353fab06db3da479abecd",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_25",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2535858154296875,
+     "sha256": "c7e2a002f03f09420815af363ed27c04fbe85c08ae8282894c693eb2399d0fe6"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.200225830078125,
+     "sha256": "f7eae38c0a88f9c2c40d8138813df292f6a4719172a92465d861c2764803b5db"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.356201171875,
+     "sha256": "28df98bcb76be8ea3199b280d93e74e47d53fdfd7868106d5aab24dd96d0ebe1"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_25",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-22_15-10-59__0001r.tiff",
+   "truth_sha256": "ec7ea30b9b369214d57038b84ebadf6a533fde5aa000253c50b0608efee73797",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_26",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2540740966796875,
+     "sha256": "d29afa8f6f5816588b9637781b2054f78ae94ff1b5deb20701a09f82c0c59211"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.1990509033203125,
+     "sha256": "7d9017663d89d92f57e6fb7f13bb723c9baad3bf732677ad5a0289faf9bab828"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.35565185546875,
+     "sha256": "b1a26960fb9b2d93c25e339839b229812f37b90c8d799955f916f746dea077e8"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_26",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-22_15-40-51__0002r.tiff",
+   "truth_sha256": "421fdbc8d65d61d8f778a987b27aca594f0019860135c94e76d407b2bdf77171",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_28",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2514801025390625,
+     "sha256": "a35811f7d85a19a80a8a72e0984f8c262452639e3daa4321096f2bd6ba0a2ab8"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.200439453125,
+     "sha256": "8e238b3b5ddf1bbc590012750996770e5bcd8909ee7b5f1a5ab14af10582330c"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3548126220703125,
+     "sha256": "71524cc0f9fef5b55a44edaaa742e19e0e69473df58666fffb49bbd1b27b4a9e"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_28",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-22_18-24-31__0009r.tiff",
+   "truth_sha256": "c1c2a95e0a0e7d7ce942a5c3b18dbe2abbe5326614fae3c0ce8053cff863d7d3",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_29",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2500762939453125,
+     "sha256": "d0c73ad0d7cfda17902de24475eba474b4835a9c851440696fa8274693ff2bed"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.2000579833984375,
+     "sha256": "d96e02f73104211508d9b4ae6882841889b1c4f5e42e7861e76aac82c0a3ecc6"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.355804443359375,
+     "sha256": "27290607aac40989200e926de1bb4945f20c14ca3fcb3b708c87c2fe4207d6d7"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_29",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-22_18-48-10__0010r.tiff",
+   "truth_sha256": "37a271ff993e23e60b5bfe98edad3612165ccd5b2d2be74044d670f911cf96e2",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_30",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.253387451171875,
+     "sha256": "c9ce628b2081c1486e7748e00cfc2f17e8adaae695c8f57c33a7ce6d84a96251"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.200469970703125,
+     "sha256": "2a6b73561a14efa1fe1d3027bdfbf2e2fe550417d23ee4bb2b25ee982503f242"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.351654052734375,
+     "sha256": "0990479e5fa83cdf249c6af9662abb74fe8525685a31d5337b8ff4c971091af8"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_30",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-25_16-12-40__0000r.tiff",
+   "truth_sha256": "0fb2886dd2c7ffba2ac7d56b14ae17b2c8ef7e7904e567dc5ac0fb7699d93714",
+   "units": "counts (uint8)"
+  },
+  {
+   "dataset_path": "img_31",
+   "group": "sicm",
+   "label_atomic_lattice": 0,
+   "masks": {
+    "cutoff_22": {
+     "miss_frac": 0.21875,
+     "sha256": "7d93b5177b3b372920c108c961773970af1b5a1dce43d32cd0197e1615ad6255"
+    },
+    "elliptical_voids": {
+     "miss_frac": 0.2523193359375,
+     "sha256": "8561329db12cd7d1ba1b94bdf2bed6354b6896d1927372cea63daec871bb13b2"
+    },
+    "mnar_sigmoid_20": {
+     "miss_frac": 0.198516845703125,
+     "sha256": "fce60089da13a1a4a137b30753b14c1ca0af85bd8e8643f72715b0d35605ed2d"
+    },
+    "tilted_dropouts_35": {
+     "miss_frac": 0.3524017333984375,
+     "sha256": "34b9a7f4e450c13a1c52416ea7a349d1d002e72f2004a5e05756ddafbb02b1a0"
+    }
+   },
+   "quantity": "SICM height (min-max stretched)",
+   "scan_id": "sicm_img_31",
+   "shape": [
+    256,
+    256
+   ],
+   "source": "EPFL SICM Zenodo 24306933 (replay_test_pack.npz)",
+   "source_file": "2022-04-26_15-23-18__0006r.tiff",
+   "truth_sha256": "83281828bf637e7ada966af7275029aaaa7d6c91d6a477fac489bb37942e9973",
+   "units": "counts (uint8)"
+  }
+ ],
+ "sicm_license": "CC-BY-SA-4.0 (EPFL SICM images, Zenodo 24306933)",
+ "sicm_pack_sha256": "5ee0c414d84936a09e70eee9a31d1c40e148ce671413198836b4b1238bc5ec42",
+ "study": "1.27-B OOD/MNAR side study"
+}

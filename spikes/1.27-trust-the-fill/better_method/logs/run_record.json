@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "trust_the_fill_v4",
+    "pnp_drunet_v4",
+    "gp_matern_2d_mlfit",
+    "kalman_noB_uq",
+    "biharmonic_pnp_drunet_eqcut",
+    "stack_gp",
+    "stack_gp_pnp_drunet",
+    "gp_mlfit_pnp_drunet",
+    "tier1_depthcal",
+    "gp_mlfit_depthcal"
+  ],
+  "command": "python3 spikes/1.27-trust-the-fill/better_method/run_offline_better.py --data-dir data/raw/1.27 --out-dir spikes/1.27-trust-the-fill/better_method/logs --workers 8 --device cuda",
+  "device": "cuda",
+  "host": "remote GPU host",
+  "n_cases": 396,
+  "n_sources": 81,
+  "numpy": "2.4.6",
+  "offline_set_sha256": "5140730264f16b9afffbba78d7a5a75ff1aa1d9967801470ad82210eeea76421",
+  "per_case_csv_sha256": "563a4a85b6eabfc62a636817ab877675cc10cb47cfaf77465cb62ffdc7a77641",
+  "python": "3.11.15",
+  "rows": 3960,
+  "scipy": "1.17.1",
+  "server_calls": 0,
+  "start_unix": 1797465643.181522,
+  "torch": "2.5.1+cu121",
+  "wall_seconds": 3753.478421241045,
+  "workers": 8
+}

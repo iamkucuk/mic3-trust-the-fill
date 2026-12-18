@@ -1,0 +1,10 @@
+{
+  "better_method/CONDITIONS_EVIDENCE.md": "4123946e6ca9de21759bc0e532c07324b7892e40f5a5c4cdcac67cf66de572ea",
+  "better_method/PREREG_CUTRTS.md": "30465853e2878d500e9e54f58690b7815e2c8409d0cacfaa5a20453aebee3639",
+  "better_method/analyze_cutrts.py": "ac25720651dd482b38f68f83763a52c873ee938938425971c5e1e6c185831ab7",
+  "better_method/cutrts_control.py": "aee52e1fe55b9aa280648339f02615f1b558b9782054e1cebcfff2a3845de048",
+  "better_method/logs/cutrts_k0_identity.csv": "25a42769281f0a08102300fc2f4389545b858c22a1c21ae700d665080358d637",
+  "better_method/logs/cutrts_offline_cutoff_per_case.csv.gz": "72feef469297010e36bb777310539297c3245606a82d9e0d5ae0d578a91a59cf",
+  "better_method/logs/cutrts_ood_mar_per_case.csv.gz": "e30b9883532e6ed1e6d34d07ebebb934c99c75f8dc7bdd817641fdf89ff1939f",
+  "better_method/run_cutrts.py": "0ca6faa5749ea273a3a40467e3abc7a4ee55a2b76211cda049a54889c001933d"
+}

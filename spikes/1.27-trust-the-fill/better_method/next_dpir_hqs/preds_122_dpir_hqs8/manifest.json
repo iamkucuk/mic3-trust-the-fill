@@ -1,0 +1,112 @@
+{
+  "code_commit": "3af262c8c02406b68122c1e0028486a3fe621272",
+  "datasets": {
+    "afm_height": {
+      "at_bound_px": 5,
+      "infer_seconds_sum": 146.801,
+      "mask_kind_counts": {
+        "blobs": 3,
+        "cutoff": 3,
+        "dropped_pixels": 3,
+        "lakes": 4,
+        "random_lines": 4,
+        "scan_lines": 4
+      },
+      "n_images": 21,
+      "npz_file": "afm_height_stack_gp_pnp_drunet_dpir_hqs8.npz",
+      "npz_sha256": "718d1969fa8ae1434ac76bd138cc07fffbdadb0548853e7fdeecf1462cc2bbdf",
+      "payload_sha256": "1a00d643b55c690bf02ad80c50a9cd4ce14f728943393fd7a4ab95b37317d39c",
+      "total_missing_px": 284497,
+      "weight_sha_checks_passed": 42
+    },
+    "kpfm": {
+      "at_bound_px": 0,
+      "infer_seconds_sum": 61.064,
+      "mask_kind_counts": {
+        "blobs": 2,
+        "cutoff": 1,
+        "dropped_pixels": 1,
+        "lakes": 2,
+        "random_lines": 2,
+        "scan_lines": 2
+      },
+      "n_images": 10,
+      "npz_file": "kpfm_stack_gp_pnp_drunet_dpir_hqs8.npz",
+      "npz_sha256": "78da5488268e7f725c870a9a278454b588c41a63915d891fa5c412597689e8d9",
+      "payload_sha256": "15b290e42dc09e7dfc09e1f03b3f007c0f21f9ba054a276f5794bd0695f8e292",
+      "total_missing_px": 121937,
+      "weight_sha_checks_passed": 20
+    },
+    "pfm_amplitude": {
+      "at_bound_px": 0,
+      "infer_seconds_sum": 113.749,
+      "mask_kind_counts": {
+        "blobs": 3,
+        "cutoff": 3,
+        "dropped_pixels": 3,
+        "lakes": 4,
+        "random_lines": 4,
+        "scan_lines": 4
+      },
+      "n_images": 21,
+      "npz_file": "pfm_amplitude_stack_gp_pnp_drunet_dpir_hqs8.npz",
+      "npz_sha256": "fd197f1b69246d3c2187b94e7fb5e39e93d7b070d6223c918d1a0993f80f133c",
+      "payload_sha256": "b6a2e5a2e033d09b2bbfbefd03040190ba47844945a4929c57bf7bed4821c207",
+      "total_missing_px": 281463,
+      "weight_sha_checks_passed": 42
+    },
+    "stem": {
+      "at_bound_px": 0,
+      "infer_seconds_sum": 161.451,
+      "mask_kind_counts": {
+        "blobs": 3,
+        "cutoff": 3,
+        "dropped_pixels": 3,
+        "lakes": 3,
+        "random_lines": 3,
+        "scan_lines": 4
+      },
+      "n_images": 19,
+      "npz_file": "stem_stack_gp_pnp_drunet_dpir_hqs8.npz",
+      "npz_sha256": "78d0cd868a995415798d6805ac0186d0c392fae1830184a8c6fce8eb1632bf81",
+      "payload_sha256": "eb709a55d2fb84deeecb6d16409a934d36a7d7afe68e050079c86affa8c33a58",
+      "total_missing_px": 273925,
+      "weight_sha_checks_passed": 38
+    },
+    "topography": {
+      "at_bound_px": 6,
+      "infer_seconds_sum": 357.4,
+      "mask_kind_counts": {
+        "blobs": 8,
+        "cutoff": 8,
+        "dropped_pixels": 8,
+        "lakes": 9,
+        "random_lines": 9,
+        "scan_lines": 9
+      },
+      "n_images": 51,
+      "npz_file": "topography_stack_gp_pnp_drunet_dpir_hqs8.npz",
+      "npz_sha256": "017e575cfea213b248d17ae7cc89409490f18f5192305ad30978779280214649",
+      "payload_sha256": "35bfc0885ff3d040ec3d9abeadf6c487491b2a9247b3b0fad14b359f69ea5eaf",
+      "total_missing_px": 693587,
+      "weight_sha_checks_passed": 102
+    }
+  },
+  "device": "cuda",
+  "evidence_level": "development",
+  "frozen_state_dict_sha256": "ebafe4afd74c74bdea135380fa1ee6a5e5f24f6260f9dbd4feddb067498ec156",
+  "host": "remote GPU host",
+  "hqs_mode": "dpir_hqs8",
+  "method": "stack_gp_pnp_drunet_dpir_hqs8",
+  "method_commit": "890c7904e5d3ac3dae9704d15b2e5dcd5e4c0ab0",
+  "n_images_total": 122,
+  "numpy": "2.4.6",
+  "per_image_csv": "infer_122_dpir_hqs8_per_image.csv",
+  "per_image_csv_sha256": "e2a3b046027bf2d7bc1c3037e50cc1e17beb27c5ac54f473950bee6835e4b51d",
+  "python": "3.11.15",
+  "scipy": "1.17.1",
+  "timestamp_utc": "2026-12-17T15:31:34Z",
+  "torch": "2.5.1+cu121",
+  "wall_seconds": 222.203123608022,
+  "workers": 4
+}

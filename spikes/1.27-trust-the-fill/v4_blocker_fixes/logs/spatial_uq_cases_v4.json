@@ -1,0 +1,163 @@
+{
+  "generator": "spikes/1.27-trust-the-fill/submission_pack/make_figures.py --write-cases",
+  "method": "HEAD V4 method.trust_the_fill_reconstruct (empirical signal-dependent variance feature + SPM scan-axis anisotropy)",
+  "purpose": "Pinned V4 metadata, cell ranks, and metrics for the 3 near-median rows of submission_pack/figures/spatial_uq_127.png",
+  "raw_data_sha256": {
+    "afm_height.npz": "3a0f11e1818a661c0c7f765ac65d34e6924d3bbf0503c168a2d2091f6950aefc",
+    "afm_height_manifest.json": "0443fdaf0ee3ce1a5958be26367bbe1a17685e5441545613e3b889b8a722cc19",
+    "pfm_amplitude.npz": "64606b4f2bcfc7d9751a968335780ab50ec5c0ea658358b91663fb2d97db3781",
+    "pfm_amplitude_manifest.json": "23b2e271dd83acc1ce5581bb819d373c1c410f34f437469eb08391eda9713eb3",
+    "stem.npz": "f1980458a292833adef0280e6541bbf4422a9c8918d254f08cb330aef8ce45f1",
+    "stem_manifest.json": "ee0240f8557683685175532d91640e7077734a98bce84e657f4ec95e1dde4869"
+  },
+  "rows": [
+    {
+      "bragg_periodic": false,
+      "case_id": "pfm_amplitude_0020__lakes",
+      "cell_median_u_r": 0.384015,
+      "data_range": 1.19595799930039e-09,
+      "dataset": "pfm_amplitude",
+      "filled_mask_sha256": "f5b8985404cd181e5b5c10a723f3c8d7c4f44de432ad99fca0b0e63c48bfe793",
+      "mask_kind": "lakes",
+      "n_filled_pixels": 3207,
+      "n_originally_missing_pixels": 1535,
+      "n_scored_holdout_pixels": 1672,
+      "note": "domain walls bridged across voids\n(near-median cell case)",
+      "rank_in_cell": "6/11",
+      "routed_mask_kind": "lakes",
+      "scored_holdout_mask_sha256": "a0d429e97a2ea0e3722c725ffd99ec2de6c3ebd4fe5fe74105a205817ccb15aa",
+      "scores": {
+        "calib_error": 0.041238,
+        "coverage_90": 0.833732,
+        "crps": 0.028966,
+        "nmae": 0.039569,
+        "nrmse": 0.054856,
+        "pearson": 0.80212,
+        "psnr": 25.215526,
+        "ssim": 0.537592,
+        "unc_err_corr": 0.384015
+      },
+      "shape": [
+        256,
+        256
+      ],
+      "source_id": "pfm_amplitude_0020",
+      "source_image_sha256": "5c87c0d16bb1486d2b889c1107856cd2b9d169e50ac9dee52ff250685a565414",
+      "title": "PFM amplitude, lakes"
+    },
+    {
+      "bragg_periodic": false,
+      "case_id": "afm_height_0008__cutoff",
+      "cell_median_u_r": 0.239009,
+      "cutoff_std_profile": {
+        "depth_rows": [
+          1,
+          10,
+          25,
+          54,
+          77
+        ],
+        "first_filled_row": 179,
+        "row_mean_std_over_data_range": [
+          0.040634,
+          0.047937,
+          0.058166,
+          0.060246,
+          0.059169
+        ]
+      },
+      "data_range": 18.297597885131836,
+      "dataset": "afm_height",
+      "filled_mask_sha256": "9a1ab9b63901cdaaccee581675bc6186b1b21d5d776519906129650652ca3109",
+      "mask_kind": "cutoff",
+      "n_filled_pixels": 21054,
+      "n_originally_missing_pixels": 2037,
+      "n_scored_holdout_pixels": 19017,
+      "note": "std grows past the last scanned row\n(near-median cell case)",
+      "rank_in_cell": "8/14",
+      "routed_mask_kind": "cutoff",
+      "scored_holdout_mask_sha256": "cd97b9f700ae40db56521acd82bd45820bd2c3ca180fb46e9373c9bf20c67615",
+      "scores": {
+        "calib_error": 0.014337,
+        "coverage_90": 0.890414,
+        "crps": 0.034173,
+        "nmae": 0.048094,
+        "nrmse": 0.062961,
+        "pearson": 0.435074,
+        "psnr": 24.018598,
+        "ssim": 0.178714,
+        "unc_err_corr": 0.246251
+      },
+      "shape": [
+        256,
+        256
+      ],
+      "source_id": "afm_height_0008",
+      "source_image_sha256": "187297dfa1c94cb533ebddb6d9745c1a95a2e1e3a7d60350cba56e4e2f003b3f",
+      "title": "AFM height, early cutoff"
+    },
+    {
+      "bragg_periodic": true,
+      "case_id": "stem_0005__cutoff_sub",
+      "cell_median_u_r": 0.090438,
+      "cutoff_std_profile": {
+        "depth_rows": [
+          1,
+          10,
+          25,
+          54,
+          131
+        ],
+        "first_filled_row": 125,
+        "row_mean_std_over_data_range": [
+          0.081421,
+          0.106282,
+          0.109684,
+          0.112275,
+          0.116188
+        ]
+      },
+      "data_range": 3972.5,
+      "dataset": "stem",
+      "filled_mask_sha256": "420f51f24fa8e8712255a8c3f1fa713ed185f53cf6ea4921f39a5f7da6b7e5b4",
+      "mask_kind": "cutoff",
+      "n_filled_pixels": 33536,
+      "n_originally_missing_pixels": 19712,
+      "n_scored_holdout_pixels": 13824,
+      "note": "2D GPA lock-in continues the lattice;\nnear-stationary interior error flattens std",
+      "rank_in_cell": "6/12",
+      "routed_mask_kind": "cutoff",
+      "scored_holdout_mask_sha256": "ce01efe7987fa0225ede565c895ba312d9d16d740f48878d30710df68eb0bbd2",
+      "scores": {
+        "calib_error": 0.017784,
+        "coverage_90": 0.913122,
+        "crps": 0.058282,
+        "nmae": 0.082037,
+        "nrmse": 0.103921,
+        "pearson": 0.423967,
+        "psnr": 19.665901,
+        "ssim": 0.33485,
+        "unc_err_corr": 0.069472
+      },
+      "scores_without_lockin": {
+        "calib_error": 0.009664,
+        "coverage_90": 0.907407,
+        "crps": 0.06412,
+        "nmae": 0.090313,
+        "nrmse": 0.114221,
+        "pearson": 0.092126,
+        "psnr": 18.845064,
+        "ssim": 0.133744,
+        "unc_err_corr": 0.051246
+      },
+      "shape": [
+        256,
+        256
+      ],
+      "source_id": "stem_0005",
+      "source_image_sha256": "6101dc47dc9ffc99f00ac6198cd27d980b2b4def0b5da3a03f0cd2cb84e4124b",
+      "title": "HAADF-STEM moire crystal, cutoff"
+    }
+  ],
+  "schema": "spatial_uq_cases_v4/v1"
+}

@@ -1,0 +1,18 @@
+{
+  "code_commit": "344cbade0ed602d73e39690574aa7c9e15af7369",
+  "data_dir": "data/raw/1.27 (5 masked .npz + manifests)",
+  "host": "Linux workstation",
+  "limit_per_kind": null,
+  "n_cases": 396,
+  "n_raw_122": 122,
+  "network_guard": "socket.connect/connect_ex/create_connection raise; gradio_client import blocked",
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "schema": "route_a_127_v1",
+  "scipy": "1.17.1",
+  "server_calls": 0,
+  "skimage": "0.26.0",
+  "threads_per_worker": 1,
+  "wall_seconds": 227.2,
+  "workers": 12
+}

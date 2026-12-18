@@ -1,0 +1,21 @@
+{
+  "arms": [
+    "anchor_stack_gp_pnp_drunet",
+    "stack_gp_pnp_drunet_dpir_hqs8"
+  ],
+  "csv_name": "offline_396_dpir_hqs8_per_case.csv.gz",
+  "csv_sha256": "257bddd42740fce06bac5135b4bccd525dc8bf210f5d639546362f7a0d08587d",
+  "cuda_device": "NVIDIA GeForce RTX 3090",
+  "device": "cuda",
+  "evidence_level": "development",
+  "n_cases": 396,
+  "n_rows": 792,
+  "offline_set_sha256": "5140730264f16b9afffbba78d7a5a75ff1aa1d9967801470ad82210eeea76421",
+  "ood_34_calls": 0,
+  "python_version": "3.11.15",
+  "server_calls": 0,
+  "study": "side-127-next-dpir-hqs8",
+  "torch_version": "2.5.1+cu121",
+  "wall_seconds": 669.896,
+  "workers": 4
+}

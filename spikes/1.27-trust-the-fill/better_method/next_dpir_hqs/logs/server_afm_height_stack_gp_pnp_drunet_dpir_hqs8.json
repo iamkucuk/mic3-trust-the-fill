@@ -1,0 +1,116 @@
+{
+  "attempts": 1,
+  "code_commit": "3af262c8c02406b68122c1e0028486a3fe621272",
+  "dataset": "afm_height",
+  "evidence_level": "development",
+  "frozen_state_dict_sha256": "ebafe4afd74c74bdea135380fa1ee6a5e5f24f6260f9dbd4feddb067498ec156",
+  "hqs_mode": "dpir_hqs8",
+  "infer_seconds": 146.801,
+  "maps_per_group": 0,
+  "mask_kind_counts": {
+    "blobs": 3,
+    "cutoff": 3,
+    "dropped_pixels": 3,
+    "lakes": 4,
+    "random_lines": 4,
+    "scan_lines": 4
+  },
+  "method": "stack_gp_pnp_drunet_dpir_hqs8",
+  "method_commit": "890c7904e5d3ac3dae9704d15b2e5dcd5e4c0ab0",
+  "n_images": 21,
+  "payload_sha256": "1a00d643b55c690bf02ad80c50a9cd4ce14f728943393fd7a4ab95b37317d39c",
+  "scoring_space": "adityaraghavan98/mic-hackathon-1.27-scoring",
+  "server_response": {
+    "by_group": {
+      "blobs": {
+        "calib_error": 0.03914883514021012,
+        "coverage_90": 0.9057254337070647,
+        "crps": 0.0035044382577008467,
+        "n": 3,
+        "nmae": 0.0046976084518295,
+        "nrmse": 0.0073368075048133585,
+        "pearson": 0.958035630919742,
+        "psnr": 44.4574179203375,
+        "ssim": 0.9688054533002662,
+        "unc_err_corr": 0.37068672690633386
+      },
+      "cutoff": {
+        "calib_error": 0.10040922619047621,
+        "coverage_90": 0.9534462932900433,
+        "crps": 0.054162700264946406,
+        "n": 3,
+        "nmae": 0.07055574141331462,
+        "nrmse": 0.09429669112213425,
+        "pearson": 0.6709090955049054,
+        "psnr": 20.660267160243688,
+        "ssim": 0.38001543215691774,
+        "unc_err_corr": 0.3266834127354068
+      },
+      "dropped_pixels": {
+        "calib_error": 0.016073600329911366,
+        "coverage_90": 0.8839752358848356,
+        "crps": 0.000945809109827864,
+        "n": 3,
+        "nmae": 0.0013250010361197165,
+        "nrmse": 0.0017618299416447018,
+        "pearson": 0.9998861583612343,
+        "psnr": 57.33033377681636,
+        "ssim": 0.9990926510788101,
+        "unc_err_corr": 0.2820581981015085
+      },
+      "lakes": {
+        "calib_error": 0.14125570019204414,
+        "coverage_90": 0.7754301062435702,
+        "crps": 0.0195713833666213,
+        "n": 4,
+        "nmae": 0.026446271900817667,
+        "nrmse": 0.03753903191652952,
+        "pearson": 0.8925980741970603,
+        "psnr": 31.56906605616371,
+        "ssim": 0.694488714782356,
+        "unc_err_corr": 0.48335943183944285
+      },
+      "random_lines": {
+        "calib_error": 0.035122601622423394,
+        "coverage_90": 0.8877691837548953,
+        "crps": 0.00545797798557099,
+        "n": 4,
+        "nmae": 0.007530100382455596,
+        "nrmse": 0.010289588547471562,
+        "pearson": 0.9818358793486733,
+        "psnr": 42.21174879630833,
+        "ssim": 0.9854559372157374,
+        "unc_err_corr": 0.31971646041992163
+      },
+      "scan_lines": {
+        "calib_error": 0.036693572998046875,
+        "coverage_90": 0.9016036987304688,
+        "crps": 0.0008433639338273507,
+        "n": 4,
+        "nmae": 0.001158213374302847,
+        "nrmse": 0.0018145954894422652,
+        "pearson": 0.999900093085081,
+        "psnr": 56.85884461031466,
+        "ssim": 0.9980855157924844,
+        "unc_err_corr": 0.40631760531100813
+      }
+    },
+    "note": "Scored on all 21 'afm_height' images (missing pixels only).",
+    "overall": {
+      "calib_error": 0.06145058941218536,
+      "coverage_90": 0.8846583252684797,
+      "crps": 0.014080945486415792,
+      "n": 21,
+      "nmae": 0.018618822759806655,
+      "nrmse": 0.02550642408700594,
+      "pearson": 0.9171941552361161,
+      "psnr": 42.18127972003071,
+      "ssim": 0.8376572840544286,
+      "unc_err_corr": 0.36480363921893694
+    },
+    "scoring_version": "2026-12-11"
+  },
+  "server_seconds": 4.341,
+  "timestamp_utc": "2026-12-17T15:51:12Z",
+  "weight_sha_checks_passed": 42
+}

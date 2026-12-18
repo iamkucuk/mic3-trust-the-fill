@@ -1,0 +1,25 @@
+=== RUN START 2026-12-17T15:07:33Z PID=262528 ===
+offline_set: 396 cases, 81 sources, sha256=5140730264f16b9afffbba78d7a5a75ff1aa1d9967801470ad82210eeea76421
+progress: 20/396 cases (29.9s)
+progress: 40/396 cases (64.7s)
+progress: 60/396 cases (104.5s)
+progress: 80/396 cases (134.4s)
+progress: 100/396 cases (150.8s)
+progress: 120/396 cases (185.3s)
+progress: 140/396 cases (216.9s)
+progress: 160/396 cases (256.5s)
+progress: 180/396 cases (263.8s)
+progress: 200/396 cases (293.3s)
+progress: 220/396 cases (338.0s)
+progress: 240/396 cases (387.9s)
+progress: 260/396 cases (434.5s)
+progress: 280/396 cases (479.7s)
+progress: 300/396 cases (506.3s)
+progress: 320/396 cases (533.2s)
+progress: 340/396 cases (572.2s)
+progress: 360/396 cases (599.9s)
+progress: 380/396 cases (643.9s)
+progress: 396/396 cases (669.8s)
+wrote 792 rows to offline_396_dpir_hqs8_per_case.csv.gz (sha256=257bddd42740fce06bac5135b4bccd525dc8bf210f5d639546362f7a0d08587d) in 669.9s
+wrote run_record_dpir_hqs8.json
+=== RUN END 2026-12-17T15:18:44Z RC=0 ===

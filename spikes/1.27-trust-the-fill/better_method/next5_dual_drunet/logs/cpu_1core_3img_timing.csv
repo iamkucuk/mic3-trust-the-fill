@@ -1,0 +1,4 @@
+dataset,source_id,mask_kind,height,width,n_missing,seconds,s1_seconds,s2_seconds,blend_selected,use_cal,reset_ok
+afm_height,afm_height_0000,scan_lines,256,256,32768,372.4734841530444,5.571539836004376,366.90194431704003,base,1,1
+topography,topography_0000,scan_lines,256,256,32768,364.8903881920269,3.403473966056481,361.4869142259704,base,1,1
+stem,stem_0000,scan_lines,256,256,32768,348.77401904191356,4.502447073929943,344.2715719679836,base,1,1

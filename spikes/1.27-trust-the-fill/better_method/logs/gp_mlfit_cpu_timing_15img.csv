@@ -1,0 +1,16 @@
+dataset,source_id,mask_kind,threads,seconds
+afm_height,afm_height_0000,scan_lines,1,2.104527
+afm_height,afm_height_0001,random_lines,1,2.917479
+afm_height,afm_height_0002,lakes,1,2.819870
+pfm_amplitude,pfm_amplitude_0000,scan_lines,1,1.664216
+pfm_amplitude,pfm_amplitude_0001,random_lines,1,3.563705
+pfm_amplitude,pfm_amplitude_0002,lakes,1,1.632974
+topography,topography_0000,scan_lines,1,3.140480
+topography,topography_0001,random_lines,1,3.649851
+topography,topography_0002,lakes,1,2.262164
+kpfm,kpfm_0000,scan_lines,1,2.003095
+kpfm,kpfm_0001,random_lines,1,2.213591
+kpfm,kpfm_0002,lakes,1,1.565616
+stem,stem_0000,scan_lines,1,1.957737
+stem,stem_0001,random_lines,1,2.295109
+stem,stem_0002,lakes,1,2.383931

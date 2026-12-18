@@ -1,0 +1,20 @@
+{
+  "better_method/PREREG_NEXT.md": "33c7d40febc0417cfcf2729d008314ec5aa2b6780b91f48d07b13a5e8ab532b5",
+  "better_method/logs/offline_396_better_per_case.csv.gz": "563a4a85b6eabfc62a636817ab877675cc10cb47cfaf77465cb62ffdc7a77641",
+  "better_method/next_dpir_hqs/eval_server_dpir_hqs8.py": "efe1b2c8abc118d2259b0d4ce23bc95ab61f46e4a36de1ab6edafefcd28df2b6",
+  "better_method/next_dpir_hqs/logs/infer_122_dpir_hqs8_per_image.csv": "e2a3b046027bf2d7bc1c3037e50cc1e17beb27c5ac54f473950bee6835e4b51d",
+  "better_method/next_dpir_hqs/logs/offline_396_dpir_hqs8_per_case.csv.gz": "257bddd42740fce06bac5135b4bccd525dc8bf210f5d639546362f7a0d08587d",
+  "better_method/next_dpir_hqs/logs/server_afm_height_stack_gp_pnp_drunet_dpir_hqs8.json": "1ad4b0332d00befe0bcd893478755091f346c9f882ec1713499affe59d9e1f97",
+  "better_method/next_dpir_hqs/logs/server_kpfm_stack_gp_pnp_drunet_dpir_hqs8.json": "3ef2c8071d49d21c43e037d7ec3bb7ba9323932e8c9f9f603a40dc2e0c6ea75e",
+  "better_method/next_dpir_hqs/logs/server_pfm_amplitude_stack_gp_pnp_drunet_dpir_hqs8.json": "3160f5f9bca4c2d450d57c43a51b8b4f32ca1b89e297042c71b7ceeac7826060",
+  "better_method/next_dpir_hqs/logs/server_query_log_dpir_hqs8.json": "fc7ee0df266c029b8ac99af82e900fe00bf22a1354ba71d96ed5a335b1b522c4",
+  "better_method/next_dpir_hqs/logs/server_stem_stack_gp_pnp_drunet_dpir_hqs8.json": "44ae343ded57767d7efb3f60f02f95b034f3d151dc11a823245dc35bbcb75f98",
+  "better_method/next_dpir_hqs/logs/server_topography_stack_gp_pnp_drunet_dpir_hqs8.json": "41f56e5fd71b4af546a103a7a2a0e5b21919f2ec2867aa242e158098cd6c567d",
+  "better_method/next_dpir_hqs/preds_122_dpir_hqs8/afm_height_stack_gp_pnp_drunet_dpir_hqs8.npz": "718d1969fa8ae1434ac76bd138cc07fffbdadb0548853e7fdeecf1462cc2bbdf",
+  "better_method/next_dpir_hqs/preds_122_dpir_hqs8/kpfm_stack_gp_pnp_drunet_dpir_hqs8.npz": "78da5488268e7f725c870a9a278454b588c41a63915d891fa5c412597689e8d9",
+  "better_method/next_dpir_hqs/preds_122_dpir_hqs8/pfm_amplitude_stack_gp_pnp_drunet_dpir_hqs8.npz": "fd197f1b69246d3c2187b94e7fb5e39e93d7b070d6223c918d1a0993f80f133c",
+  "better_method/next_dpir_hqs/preds_122_dpir_hqs8/stem_stack_gp_pnp_drunet_dpir_hqs8.npz": "78d0cd868a995415798d6805ac0186d0c392fae1830184a8c6fce8eb1632bf81",
+  "better_method/next_dpir_hqs/preds_122_dpir_hqs8/topography_stack_gp_pnp_drunet_dpir_hqs8.npz": "017e575cfea213b248d17ae7cc89409490f18f5192305ad30978779280214649",
+  "better_method/next_dpir_hqs/run_next_dpir_hqs.py": "5a3a99bcfc8f1f7108064a8bc241fcbf831c1272ac32323315d11341ad1b23dd",
+  "drunet_fwsp/method_drunet_fwsp.py": "44e3bb04725dd884fcd7059b2d685f727e1f24f91e45992fa0a18f98d2efbeff"
+}

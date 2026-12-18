@@ -1,0 +1,115 @@
+{
+  "attempts": 1,
+  "dataset": "stem",
+  "evidence_level": "development",
+  "frozen_state_dict_sha256": "ebafe4afd74c74bdea135380fa1ee6a5e5f24f6260f9dbd4feddb067498ec156",
+  "hqs_mode": "dpir_hqs8",
+  "infer_seconds": 87.729,
+  "maps_per_group": 0,
+  "mask_kind_counts": {
+    "blobs": 3,
+    "cutoff": 3,
+    "dropped_pixels": 3,
+    "lakes": 3,
+    "random_lines": 3,
+    "scan_lines": 4
+  },
+  "method": "gp_mlfit_pnp_drunet_dpir_hqs8",
+  "method_commit": "d14eeb26316513aef289ea1ef4c6df7b8a293993",
+  "n_images": 19,
+  "payload_sha256": "40d0537136224919c8b69222501f59aa608914977e75aa297d07638b7f42eebc",
+  "scoring_space": "adityaraghavan98/mic-hackathon-1.27-scoring",
+  "server_response": {
+    "by_group": {
+      "blobs": {
+        "calib_error": 0.009487414330637628,
+        "coverage_90": 0.9004993926159819,
+        "crps": 0.06403279534733158,
+        "n": 3,
+        "nmae": 0.09100216665315479,
+        "nrmse": 0.1129352511258862,
+        "pearson": 0.35860581560668053,
+        "psnr": 18.952678534899388,
+        "ssim": 0.6231467258939251,
+        "unc_err_corr": 0.013505507373291497
+      },
+      "cutoff": {
+        "calib_error": 0.08272541260822512,
+        "coverage_90": 0.9614617153679653,
+        "crps": 0.07468814824869335,
+        "n": 3,
+        "nmae": 0.0998945839387448,
+        "nrmse": 0.12820816391916334,
+        "pearson": 0.44837185333144075,
+        "psnr": 17.92003205294584,
+        "ssim": 0.36095973773161555,
+        "unc_err_corr": 0.12540123624129987
+      },
+      "dropped_pixels": {
+        "calib_error": 0.009145988400198266,
+        "coverage_90": 0.8927242866131063,
+        "crps": 0.043463576499833095,
+        "n": 3,
+        "nmae": 0.06143350281342066,
+        "nrmse": 0.07704628242688533,
+        "pearson": 0.7130933576346162,
+        "psnr": 23.41468894265947,
+        "ssim": 0.8670274200875898,
+        "unc_err_corr": 0.05919010197360586
+      },
+      "lakes": {
+        "calib_error": 0.035971706454998316,
+        "coverage_90": 0.932115749995234,
+        "crps": 0.03137801418636731,
+        "n": 3,
+        "nmae": 0.04429877693766593,
+        "nrmse": 0.055115436180264016,
+        "pearson": 0.5899372014850925,
+        "psnr": 26.93703716938805,
+        "ssim": 0.5976237026485552,
+        "unc_err_corr": 0.022605886090273166
+      },
+      "random_lines": {
+        "calib_error": 0.020412468161243407,
+        "coverage_90": 0.9181403956874564,
+        "crps": 0.029594158024213998,
+        "n": 3,
+        "nmae": 0.041753034561027864,
+        "nrmse": 0.052537157672105005,
+        "pearson": 0.9028694779986894,
+        "psnr": 25.948777513989995,
+        "ssim": 0.9274861989981728,
+        "unc_err_corr": 0.07645416549285101
+      },
+      "scan_lines": {
+        "calib_error": 0.012867736816406253,
+        "coverage_90": 0.8936691284179688,
+        "crps": 0.04138958936144507,
+        "n": 4,
+        "nmae": 0.05838094825017587,
+        "nrmse": 0.07334673980478147,
+        "pearson": 0.6539900112643602,
+        "psnr": 23.430813957870527,
+        "ssim": 0.6982174201831166,
+        "unc_err_corr": 0.05109932663714504
+      }
+    },
+    "note": "Scored on all 19 'stem' images (missing pixels only).",
+    "overall": {
+      "calib_error": 0.028435121128618162,
+      "coverage_90": 0.9164351114496188,
+      "crps": 0.04742438027798074,
+      "n": 19,
+      "nmae": 0.06612716885903165,
+      "nrmse": 0.08319817185484756,
+      "pearson": 0.61114461955348,
+      "psnr": 22.767338028625545,
+      "ssim": 0.6790768675904958,
+      "unc_err_corr": 0.05804270396807775
+    },
+    "scoring_version": "2026-12-11"
+  },
+  "server_seconds": 1.877,
+  "timestamp_utc": "2026-12-17T17:25:29Z",
+  "weight_sha_checks_passed": 38
+}

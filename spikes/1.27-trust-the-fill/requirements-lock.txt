@@ -1,0 +1,11 @@
+# Exact pinned package versions verified for Challenge 1.27 v4/v4.2 runs (Claude F-12).
+# Pure-stdlib verification (`replay.py`, `replay_drunet_fwsp.py`, `replay_equal_uq.py`,
+# `replay_route_a.py`, `replay_v4.py`) requires ZERO third-party packages on Python 3.9 or 3.13.
+numpy==2.4.2
+scipy==1.17.1
+scikit-image==0.26.0
+matplotlib==3.10.8
+pillow==12.3.0
+gradio-client==2.2.0
+# Optional Tier 2 (`drunet_fwsp/requirements-tier2.txt`):
+# torch==2.11.0 (macOS MPS) or torch==2.5.1+cu121 (Linux CUDA)

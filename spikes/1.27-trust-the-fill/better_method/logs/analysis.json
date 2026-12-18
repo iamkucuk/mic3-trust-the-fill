@@ -1,0 +1,1777 @@
+{
+  "bars": {
+    "candidate_1": "fail",
+    "candidate_2": "pass",
+    "candidate_3": "fail",
+    "candidate_3_mean_interior_gain": 0.03055268115527382
+  },
+  "cells": {
+    "gp_mlfit_depthcal - gp_matern_2d_mlfit": {
+      "crps_wins": 18,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.0,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 0.0,
+        "afm_height/lakes": 0.0,
+        "afm_height/random_lines": 0.0,
+        "afm_height/scan_lines": 0.0,
+        "kpfm/blobs": 0.0,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 0.0,
+        "kpfm/lakes": 0.0,
+        "kpfm/random_lines": 0.0,
+        "kpfm/scan_lines": 0.0,
+        "pfm_amplitude/blobs": 0.0,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": 0.0,
+        "pfm_amplitude/lakes": 0.0,
+        "pfm_amplitude/random_lines": 0.0,
+        "pfm_amplitude/scan_lines": 0.0,
+        "stem/blobs": 0.0,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": 0.0,
+        "stem/lakes": 0.0,
+        "stem/random_lines": 0.0,
+        "stem/scan_lines": 0.0,
+        "topography/blobs": 0.0,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 0.0,
+        "topography/lakes": 0.0,
+        "topography/random_lines": 0.0,
+        "topography/scan_lines": 0.0
+      },
+      "psnr_wins": 0,
+      "worst_psnr_cell": "afm_height/blobs",
+      "worst_psnr_diff": 0.0
+    },
+    "gp_mlfit_pnp_drunet - gp_matern_2d_mlfit": {
+      "crps_wins": 25,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.33676487394019716,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 0.7102892486666121,
+        "afm_height/lakes": 0.28546211706412095,
+        "afm_height/random_lines": 0.09981774276683808,
+        "afm_height/scan_lines": 0.26961244939769813,
+        "kpfm/blobs": 0.17236458265128007,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 0.14477837171111219,
+        "kpfm/lakes": 0.12589722498873002,
+        "kpfm/random_lines": 0.27067323739930416,
+        "kpfm/scan_lines": 0.3010190281122398,
+        "pfm_amplitude/blobs": 0.6570808595740374,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": 0.7097505283716572,
+        "pfm_amplitude/lakes": 0.2797998906937984,
+        "pfm_amplitude/random_lines": 0.489238176558942,
+        "pfm_amplitude/scan_lines": 0.300411234405658,
+        "stem/blobs": 0.19010840123953088,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": 0.12966438633575095,
+        "stem/lakes": 0.22287444887851038,
+        "stem/random_lines": 0.06398728067510717,
+        "stem/scan_lines": 0.06398716046410158,
+        "topography/blobs": 0.38520904703467806,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 0.30273809623783876,
+        "topography/lakes": 0.17551654088961044,
+        "topography/random_lines": 0.030815886514353963,
+        "topography/scan_lines": 0.3084348596053843
+      },
+      "psnr_wins": 25,
+      "worst_psnr_cell": "afm_height/cutoff",
+      "worst_psnr_diff": 0.0
+    },
+    "gp_mlfit_pnp_drunet - pnp_drunet_v4": {
+      "crps_wins": 9,
+      "psnr_cell_diff": {
+        "afm_height/blobs": -0.11129298635914608,
+        "afm_height/cutoff": -0.45583514531112,
+        "afm_height/dropped_pixels": 0.9607396729809778,
+        "afm_height/lakes": -0.35005935013188605,
+        "afm_height/random_lines": -0.7711779245064818,
+        "afm_height/scan_lines": 0.5301869168565574,
+        "kpfm/blobs": 0.2760054423141014,
+        "kpfm/cutoff": -0.0629399477153072,
+        "kpfm/dropped_pixels": 0.18760846939866838,
+        "kpfm/lakes": -0.4860762678876718,
+        "kpfm/random_lines": -0.44973466452416844,
+        "kpfm/scan_lines": -0.5787223354404887,
+        "pfm_amplitude/blobs": 0.3295636265159949,
+        "pfm_amplitude/cutoff": -0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": -0.0937573342484157,
+        "pfm_amplitude/lakes": -0.4284929903901009,
+        "pfm_amplitude/random_lines": -0.05228111449573447,
+        "pfm_amplitude/scan_lines": 0.09377461084400451,
+        "stem/blobs": 0.04883572424365923,
+        "stem/cutoff": -0.6823536455266694,
+        "stem/dropped_pixels": -0.043021726862320975,
+        "stem/lakes": -0.5798468582365928,
+        "stem/random_lines": -0.01085855719443174,
+        "stem/scan_lines": -0.14608661617210217,
+        "topography/blobs": 1.318814991685862,
+        "topography/cutoff": -0.020929369645298124,
+        "topography/dropped_pixels": 0.7299730222770862,
+        "topography/lakes": 0.43973197940580633,
+        "topography/random_lines": 0.08943642816959141,
+        "topography/scan_lines": -0.19427279207435078
+      },
+      "psnr_wins": 11,
+      "worst_psnr_cell": "afm_height/random_lines",
+      "worst_psnr_diff": -0.7711779245064818
+    },
+    "pnp_drunet_v4 - gp_matern_2d_mlfit": {
+      "crps_wins": 24,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.44805786029934325,
+        "afm_height/cutoff": 0.45583514531112,
+        "afm_height/dropped_pixels": -0.2504504243143657,
+        "afm_height/lakes": 0.635521467196007,
+        "afm_height/random_lines": 0.8709956672733199,
+        "afm_height/scan_lines": -0.26057446745885926,
+        "kpfm/blobs": -0.10364085966282133,
+        "kpfm/cutoff": 0.0629399477153072,
+        "kpfm/dropped_pixels": -0.04283009768755619,
+        "kpfm/lakes": 0.6119734928764018,
+        "kpfm/random_lines": 0.7204079019234726,
+        "kpfm/scan_lines": 0.8797413635527285,
+        "pfm_amplitude/blobs": 0.3275172330580425,
+        "pfm_amplitude/cutoff": 0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": 0.8035078626200729,
+        "pfm_amplitude/lakes": 0.7082928810838993,
+        "pfm_amplitude/random_lines": 0.5415192910546764,
+        "pfm_amplitude/scan_lines": 0.20663662356165347,
+        "stem/blobs": 0.14127267699587165,
+        "stem/cutoff": 0.6823536455266694,
+        "stem/dropped_pixels": 0.17268611319807192,
+        "stem/lakes": 0.8027213071151031,
+        "stem/random_lines": 0.07484583786953891,
+        "stem/scan_lines": 0.21007377663620375,
+        "topography/blobs": -0.933605944651184,
+        "topography/cutoff": 0.020929369645298124,
+        "topography/dropped_pixels": -0.4272349260392474,
+        "topography/lakes": -0.2642154385161959,
+        "topography/random_lines": -0.058620541655237446,
+        "topography/scan_lines": 0.5027076516797351
+      },
+      "psnr_wins": 22,
+      "worst_psnr_cell": "topography/blobs",
+      "worst_psnr_diff": -0.933605944651184
+    },
+    "stack_gp - gp_matern_2d_mlfit": {
+      "crps_wins": 28,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.2785197404243789,
+        "afm_height/cutoff": 0.45583514531112,
+        "afm_height/dropped_pixels": 0.14011477811740747,
+        "afm_height/lakes": 0.06716874685026397,
+        "afm_height/random_lines": 0.40457294867983506,
+        "afm_height/scan_lines": 0.24744821669487038,
+        "kpfm/blobs": 0.08480974174851852,
+        "kpfm/cutoff": 0.0629399477153072,
+        "kpfm/dropped_pixels": 0.003230053785102882,
+        "kpfm/lakes": 0.7100092476041127,
+        "kpfm/random_lines": 0.4105683466724557,
+        "kpfm/scan_lines": 0.7987321700460441,
+        "pfm_amplitude/blobs": 0.07261171028430624,
+        "pfm_amplitude/cutoff": 0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": 0.21742811676955753,
+        "pfm_amplitude/lakes": 0.3684753691456777,
+        "pfm_amplitude/random_lines": 0.16349595891185587,
+        "pfm_amplitude/scan_lines": 0.1490827187503676,
+        "stem/blobs": 0.09740121493586074,
+        "stem/cutoff": 0.6823536455266694,
+        "stem/dropped_pixels": 0.08797048482577807,
+        "stem/lakes": 0.5056459579184782,
+        "stem/random_lines": 0.020013249889895945,
+        "stem/scan_lines": 0.1740542579209361,
+        "topography/blobs": -0.061633052893419915,
+        "topography/cutoff": 0.020929369645298124,
+        "topography/dropped_pixels": 0.016483949879393833,
+        "topography/lakes": 0.1774843065779379,
+        "topography/random_lines": 0.0245095035474705,
+        "topography/scan_lines": 0.30803709833561754
+      },
+      "psnr_wins": 29,
+      "worst_psnr_cell": "topography/blobs",
+      "worst_psnr_diff": -0.061633052893419915
+    },
+    "stack_gp - kalman_noB_uq": {
+      "crps_wins": 30,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 1.8754399328595994,
+        "afm_height/cutoff": 1.166942916646434,
+        "afm_height/dropped_pixels": 2.9779883954045303,
+        "afm_height/lakes": 1.8294539856193595,
+        "afm_height/random_lines": 0.31022804045032615,
+        "afm_height/scan_lines": 1.6152051994356142,
+        "kpfm/blobs": 1.462647683578517,
+        "kpfm/cutoff": 2.285920095642446,
+        "kpfm/dropped_pixels": 1.5316142495963092,
+        "kpfm/lakes": 1.6447758244811155,
+        "kpfm/random_lines": 0.08552875390404324,
+        "kpfm/scan_lines": 0.2605623262387482,
+        "pfm_amplitude/blobs": 1.076990369819594,
+        "pfm_amplitude/cutoff": 2.9603589663290997,
+        "pfm_amplitude/dropped_pixels": 0.7050533442024651,
+        "pfm_amplitude/lakes": 0.5131945474705333,
+        "pfm_amplitude/random_lines": 0.35270100300745355,
+        "pfm_amplitude/scan_lines": 0.726847574940745,
+        "stem/blobs": 0.6969423233456666,
+        "stem/cutoff": 1.4213235813147858,
+        "stem/dropped_pixels": 0.3658192479676039,
+        "stem/lakes": 0.30393655704734,
+        "stem/random_lines": 0.762199809584942,
+        "stem/scan_lines": 1.0138895750063064,
+        "topography/blobs": 4.563097029933807,
+        "topography/cutoff": 2.8132452221382707,
+        "topography/dropped_pixels": 4.414377592394921,
+        "topography/lakes": 2.905071251434549,
+        "topography/random_lines": 2.1678208319323957,
+        "topography/scan_lines": 1.257658619192334
+      },
+      "psnr_wins": 30,
+      "worst_psnr_cell": "kpfm/random_lines",
+      "worst_psnr_diff": 0.08552875390404324
+    },
+    "stack_gp - pnp_drunet_v4": {
+      "crps_wins": 9,
+      "psnr_cell_diff": {
+        "afm_height/blobs": -0.16953811987496437,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 0.3905652024317732,
+        "afm_height/lakes": -0.568352720345743,
+        "afm_height/random_lines": -0.46642271859348483,
+        "afm_height/scan_lines": 0.5080226841537296,
+        "kpfm/blobs": 0.18845060141133985,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 0.04606015147265907,
+        "kpfm/lakes": 0.09803575472771087,
+        "kpfm/random_lines": -0.3098395552510169,
+        "kpfm/scan_lines": -0.08100919350668434,
+        "pfm_amplitude/blobs": -0.25490552277373624,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": -0.5860797458505154,
+        "pfm_amplitude/lakes": -0.33981751193822163,
+        "pfm_amplitude/random_lines": -0.3780233321428206,
+        "pfm_amplitude/scan_lines": -0.05755390481128586,
+        "stem/blobs": -0.04387146206001091,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": -0.08471562837229385,
+        "stem/lakes": -0.2970753491966249,
+        "stem/random_lines": -0.054832587979642966,
+        "stem/scan_lines": -0.03601951871526765,
+        "topography/blobs": 0.871972891757764,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 0.44371887591864123,
+        "topography/lakes": 0.4416997450941338,
+        "topography/random_lines": 0.08313004520270795,
+        "topography/scan_lines": -0.19467055334411754
+      },
+      "psnr_wins": 9,
+      "worst_psnr_cell": "pfm_amplitude/dropped_pixels",
+      "worst_psnr_diff": -0.5860797458505154
+    },
+    "stack_gp - trust_the_fill_v4": {
+      "crps_wins": 22,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.349328346587356,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 1.8145067082633233,
+        "afm_height/lakes": -0.4768757376123105,
+        "afm_height/random_lines": -0.012934848055024872,
+        "afm_height/scan_lines": 0.6900612698355459,
+        "kpfm/blobs": 0.5059845759734358,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 1.1949224806388443,
+        "kpfm/lakes": 0.14964773640812012,
+        "kpfm/random_lines": 0.06463024584694921,
+        "kpfm/scan_lines": 4.553413290864228e-07,
+        "pfm_amplitude/blobs": 0.32939824329117684,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": 0.24364408181232022,
+        "pfm_amplitude/lakes": -0.1985602638946169,
+        "pfm_amplitude/random_lines": 0.11109637925835969,
+        "pfm_amplitude/scan_lines": 0.17659766805941501,
+        "stem/blobs": 0.13543501894666932,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": 0.084967112843362,
+        "stem/lakes": -0.2505296011176057,
+        "stem/random_lines": 0.07826089050772467,
+        "stem/scan_lines": 0.022722066869999225,
+        "topography/blobs": 1.4641011709964147,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 1.8644702699926938,
+        "topography/lakes": 0.5524511337362767,
+        "topography/random_lines": 0.35204297053928,
+        "topography/scan_lines": 0.05268462318795031
+      },
+      "psnr_wins": 21,
+      "worst_psnr_cell": "afm_height/lakes",
+      "worst_psnr_diff": -0.4768757376123105
+    },
+    "stack_gp_pnp_drunet - gp_matern_2d_mlfit": {
+      "crps_wins": 30,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.6587418496403004,
+        "afm_height/cutoff": 0.45583514531112,
+        "afm_height/dropped_pixels": 0.8526618118940803,
+        "afm_height/lakes": 0.16483858688602027,
+        "afm_height/random_lines": 0.7805598486792178,
+        "afm_height/scan_lines": 0.3638108808295968,
+        "kpfm/blobs": 0.23961338054878922,
+        "kpfm/cutoff": 0.0629399477153072,
+        "kpfm/dropped_pixels": 0.14724865952159405,
+        "kpfm/lakes": 0.741209795990784,
+        "kpfm/random_lines": 0.5934509589412897,
+        "kpfm/scan_lines": 0.8802655686737069,
+        "pfm_amplitude/blobs": 0.6206234213609498,
+        "pfm_amplitude/cutoff": 0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": 0.8523625861904804,
+        "pfm_amplitude/lakes": 0.5179861144635289,
+        "pfm_amplitude/random_lines": 0.590728710856645,
+        "pfm_amplitude/scan_lines": 0.36720937827736577,
+        "stem/blobs": 0.19931077502683792,
+        "stem/cutoff": 0.6823536455266694,
+        "stem/dropped_pixels": 0.1733529589511278,
+        "stem/lakes": 0.5942200120300569,
+        "stem/random_lines": 0.07878122153855927,
+        "stem/scan_lines": 0.2096746158264864,
+        "topography/blobs": 0.2880327000046208,
+        "topography/cutoff": 0.020929369645298124,
+        "topography/dropped_pixels": 0.3906419777031189,
+        "topography/lakes": 0.28337651845848555,
+        "topography/random_lines": 0.10609099047842818,
+        "topography/scan_lines": 0.5468028010544401
+      },
+      "psnr_wins": 30,
+      "worst_psnr_cell": "topography/cutoff",
+      "worst_psnr_diff": 0.020929369645298124
+    },
+    "stack_gp_pnp_drunet - gp_mlfit_pnp_drunet": {
+      "crps_wins": 27,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.3219769757001032,
+        "afm_height/cutoff": 0.45583514531112,
+        "afm_height/dropped_pixels": 0.14237256322746816,
+        "afm_height/lakes": -0.12062353017810068,
+        "afm_height/random_lines": 0.6807421059123797,
+        "afm_height/scan_lines": 0.09419843143189865,
+        "kpfm/blobs": 0.06724879789750915,
+        "kpfm/cutoff": 0.0629399477153072,
+        "kpfm/dropped_pixels": 0.0024702878104818637,
+        "kpfm/lakes": 0.6153125710020539,
+        "kpfm/random_lines": 0.3227777215419856,
+        "kpfm/scan_lines": 0.5792465405614671,
+        "pfm_amplitude/blobs": -0.036457438213087556,
+        "pfm_amplitude/cutoff": 0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": 0.14261205781882325,
+        "pfm_amplitude/lakes": 0.23818622376973053,
+        "pfm_amplitude/random_lines": 0.10149053429770305,
+        "pfm_amplitude/scan_lines": 0.0667981438717078,
+        "stem/blobs": 0.009202373787307039,
+        "stem/cutoff": 0.6823536455266694,
+        "stem/dropped_pixels": 0.04368857261537684,
+        "stem/lakes": 0.37134556315154654,
+        "stem/random_lines": 0.014793940863452093,
+        "stem/scan_lines": 0.1456874553623848,
+        "topography/blobs": -0.09717634703005729,
+        "topography/cutoff": 0.020929369645298124,
+        "topography/dropped_pixels": 0.08790388146528016,
+        "topography/lakes": 0.10785997756887511,
+        "topography/random_lines": 0.07527510396407422,
+        "topography/scan_lines": 0.23836794144905582
+      },
+      "psnr_wins": 27,
+      "worst_psnr_cell": "afm_height/lakes",
+      "worst_psnr_diff": -0.12062353017810068
+    },
+    "stack_gp_pnp_drunet - pnp_drunet_v4": {
+      "crps_wins": 18,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.2106839893409571,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 1.103112236208446,
+        "afm_height/lakes": -0.47068288030998673,
+        "afm_height/random_lines": -0.0904358185941021,
+        "afm_height/scan_lines": 0.624385348288456,
+        "kpfm/blobs": 0.34325424021161055,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 0.19007875720915024,
+        "kpfm/lakes": 0.12923630311438217,
+        "kpfm/random_lines": -0.12695694298218285,
+        "kpfm/scan_lines": 0.0005242051209783938,
+        "pfm_amplitude/blobs": 0.29310618830290736,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": 0.04885472357040754,
+        "pfm_amplitude/lakes": -0.19030676662037038,
+        "pfm_amplitude/random_lines": 0.04920941980196858,
+        "pfm_amplitude/scan_lines": 0.1605727547157123,
+        "stem/blobs": 0.05803809803096627,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": 0.0006668457530558669,
+        "stem/lakes": -0.20850129508504622,
+        "stem/random_lines": 0.003935383669020354,
+        "stem/scan_lines": -0.00039916080971735823,
+        "topography/blobs": 1.2216386446558047,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 0.8178769037423663,
+        "topography/lakes": 0.5475919569746814,
+        "topography/random_lines": 0.16471153213366563,
+        "topography/scan_lines": 0.044095149374705045
+      },
+      "psnr_wins": 19,
+      "worst_psnr_cell": "afm_height/lakes",
+      "worst_psnr_diff": -0.47068288030998673
+    },
+    "tier1_depthcal - trust_the_fill_v4": {
+      "crps_wins": 18,
+      "psnr_cell_diff": {
+        "afm_height/blobs": 0.0,
+        "afm_height/cutoff": 0.0,
+        "afm_height/dropped_pixels": 0.0,
+        "afm_height/lakes": 0.0,
+        "afm_height/random_lines": 0.0,
+        "afm_height/scan_lines": 0.0,
+        "kpfm/blobs": 0.0,
+        "kpfm/cutoff": 0.0,
+        "kpfm/dropped_pixels": 0.0,
+        "kpfm/lakes": 0.0,
+        "kpfm/random_lines": 0.0,
+        "kpfm/scan_lines": 0.0,
+        "pfm_amplitude/blobs": 0.0,
+        "pfm_amplitude/cutoff": 0.0,
+        "pfm_amplitude/dropped_pixels": 0.0,
+        "pfm_amplitude/lakes": 0.0,
+        "pfm_amplitude/random_lines": 0.0,
+        "pfm_amplitude/scan_lines": 0.0,
+        "stem/blobs": 0.0,
+        "stem/cutoff": 0.0,
+        "stem/dropped_pixels": 0.0,
+        "stem/lakes": 0.0,
+        "stem/random_lines": 0.0,
+        "stem/scan_lines": 0.0,
+        "topography/blobs": 0.0,
+        "topography/cutoff": 0.0,
+        "topography/dropped_pixels": 0.0,
+        "topography/lakes": 0.0,
+        "topography/random_lines": 0.0,
+        "topography/scan_lines": 0.0
+      },
+      "psnr_wins": 0,
+      "worst_psnr_cell": "afm_height/blobs",
+      "worst_psnr_diff": 0.0
+    },
+    "trust_the_fill_v4 - gp_matern_2d_mlfit": {
+      "crps_wins": 18,
+      "psnr_cell_diff": {
+        "afm_height/blobs": -0.07080860616297713,
+        "afm_height/cutoff": 0.45583514531112,
+        "afm_height/dropped_pixels": -1.6743919301459158,
+        "afm_height/lakes": 0.5440444844625745,
+        "afm_height/random_lines": 0.41750779673485994,
+        "afm_height/scan_lines": -0.44261305314067556,
+        "kpfm/blobs": -0.4211748342249173,
+        "kpfm/cutoff": 0.0629399477153072,
+        "kpfm/dropped_pixels": -1.1916924268537414,
+        "kpfm/lakes": 0.5603615111959925,
+        "kpfm/random_lines": 0.34593810082550647,
+        "kpfm/scan_lines": 0.798731714704715,
+        "pfm_amplitude/blobs": -0.2567865330068706,
+        "pfm_amplitude/cutoff": 0.12126944336483803,
+        "pfm_amplitude/dropped_pixels": -0.02621596504276269,
+        "pfm_amplitude/lakes": 0.5670356330402946,
+        "pfm_amplitude/random_lines": 0.052399579653496176,
+        "pfm_amplitude/scan_lines": -0.02751494930904741,
+        "stem/blobs": -0.03803380401080858,
+        "stem/cutoff": 0.6823536455266694,
+        "stem/dropped_pixels": 0.00300337198241607,
+        "stem/lakes": 0.7561755590360839,
+        "stem/random_lines": -0.05824764061782872,
+        "stem/scan_lines": 0.15133219105093687,
+        "topography/blobs": -1.5257342238898346,
+        "topography/cutoff": 0.020929369645298124,
+        "topography/dropped_pixels": -1.8479863201133,
+        "topography/lakes": -0.37496682715833884,
+        "topography/random_lines": -0.3275334669918095,
+        "topography/scan_lines": 0.25535247514766723
+      },
+      "psnr_wins": 16,
+      "worst_psnr_cell": "topography/dropped_pixels",
+      "worst_psnr_diff": -1.8479863201133
+    }
+  },
+  "diff": {
+    "gp_mlfit_depthcal - gp_matern_2d_mlfit": {
+      "calib_error": [
+        -0.005731145036816587,
+        -0.00953707879064901,
+        -0.002100415553684062
+      ],
+      "coverage_90": [
+        -0.00884207145063034,
+        -0.01518332745048361,
+        -0.003190926351187252
+      ],
+      "crps": [
+        -0.00010229148102397694,
+        -0.00014613331820321658,
+        -6.251891958488369e-05
+      ],
+      "nmae": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nrmse": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pearson": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psnr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ssim": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unc_err_corr": [
+        -0.0013204121547067775,
+        -0.0043437929758105825,
+        0.001544130122773637
+      ]
+    },
+    "gp_mlfit_pnp_drunet - gp_matern_2d_mlfit": {
+      "calib_error": [
+        0.0003378667506797222,
+        -0.0023311781173234137,
+        0.0029332796372687196
+      ],
+      "coverage_90": [
+        -0.007640056828012656,
+        -0.010275790672046927,
+        -0.004845299571225873
+      ],
+      "crps": [
+        -0.0004762713160607254,
+        -0.0007007709192207778,
+        -0.00032396293226983366
+      ],
+      "nmae": [
+        -0.0006162392387816286,
+        -0.0009353730190358794,
+        -0.0003914411827236227
+      ],
+      "nrmse": [
+        -0.0008497016149417414,
+        -0.0012524181218054955,
+        -0.0005770942407397826
+      ],
+      "pearson": [
+        0.0057158709562952536,
+        0.0038845819025017493,
+        0.007823845388468545
+      ],
+      "psnr": [
+        0.23420985580590287,
+        0.1660385070501619,
+        0.30232578660075143
+      ],
+      "ssim": [
+        0.004556136008114889,
+        0.0032295288950118747,
+        0.005981192004313451
+      ],
+      "unc_err_corr": [
+        -0.020074883980351475,
+        -0.024348114074151255,
+        -0.01585250610377033
+      ]
+    },
+    "gp_mlfit_pnp_drunet - pnp_drunet_v4": {
+      "calib_error": [
+        -0.0013947761873129105,
+        -0.004762950800649303,
+        0.002035722720798501
+      ],
+      "coverage_90": [
+        0.001434735602842875,
+        -0.003155170676127747,
+        0.006306909527196404
+      ],
+      "crps": [
+        0.0005318141528687245,
+        0.00019232183099793354,
+        0.0008743725987416726
+      ],
+      "nmae": [
+        0.0008350594369317746,
+        0.00036447920141335585,
+        0.0013113375870721197
+      ],
+      "nrmse": [
+        0.0010433902187800613,
+        0.0004928039997644753,
+        0.0015890203415077203
+      ],
+      "pearson": [
+        -0.0204000564499816,
+        -0.027968504446382388,
+        -0.013144906503318432
+      ],
+      "psnr": [
+        -0.021144606179826855,
+        -0.11464110599091411,
+        0.07208774526888974
+      ],
+      "ssim": [
+        -0.007090451062735034,
+        -0.011710129770627175,
+        -0.0028356420541111567
+      ],
+      "unc_err_corr": [
+        0.00035732196966178133,
+        -0.007566235378776616,
+        0.008286765306175854
+      ]
+    },
+    "pnp_drunet_v4 - gp_matern_2d_mlfit": {
+      "calib_error": [
+        0.0017326429379926316,
+        -0.0022707380332605827,
+        0.005848432688224959
+      ],
+      "coverage_90": [
+        -0.009074792430855533,
+        -0.014212258087399562,
+        -0.004331973291642006
+      ],
+      "crps": [
+        -0.0010080854689294499,
+        -0.001478839515528869,
+        -0.0005864917145320705
+      ],
+      "nmae": [
+        -0.0014512986757134032,
+        -0.0021002511077227314,
+        -0.0008592858619963482
+      ],
+      "nrmse": [
+        -0.0018930918337218025,
+        -0.0027065834871117115,
+        -0.0011837618519205723
+      ],
+      "pearson": [
+        0.026115927406276843,
+        0.01790043717718473,
+        0.03470873429977214
+      ],
+      "psnr": [
+        0.25535446198572975,
+        0.12576841349072712,
+        0.38502145846071634
+      ],
+      "ssim": [
+        0.011646587070849927,
+        0.00679629752040886,
+        0.016862103230839743
+      ],
+      "unc_err_corr": [
+        -0.02043220595001326,
+        -0.029723971139211016,
+        -0.011253299298596251
+      ]
+    },
+    "stack_gp - gp_matern_2d_mlfit": {
+      "calib_error": [
+        -0.0013164650010799447,
+        -0.004160642581532084,
+        0.0015501026061902742
+      ],
+      "coverage_90": [
+        -0.004337615881196566,
+        -0.008379087005414199,
+        -0.000644512115011991
+      ],
+      "crps": [
+        -0.0008961347719796451,
+        -0.001222322376133031,
+        -0.0005748306748512874
+      ],
+      "nmae": [
+        -0.0013042021543890926,
+        -0.001755423185074036,
+        -0.0008752927267817969
+      ],
+      "nrmse": [
+        -0.0016228570873158036,
+        -0.002123888918970846,
+        -0.00113444422167449
+      ],
+      "pearson": [
+        0.024523957744100003,
+        0.016881813575769292,
+        0.03248455695721583
+      ],
+      "psnr": [
+        0.2269854128995312,
+        0.16400438520570046,
+        0.2937828557965485
+      ],
+      "ssim": [
+        0.011555033661878461,
+        0.007433962484797202,
+        0.016165807845810804
+      ],
+      "unc_err_corr": [
+        -0.006417619027094134,
+        -0.013970982808095984,
+        0.0017805729791349942
+      ]
+    },
+    "stack_gp - kalman_noB_uq": {
+      "calib_error": [
+        -0.011536700413182258,
+        -0.01490098688240322,
+        -0.008179406069200323
+      ],
+      "coverage_90": [
+        -0.008178536980305188,
+        -0.013210443801029223,
+        -0.002914020511228104
+      ],
+      "crps": [
+        -0.006548225577722541,
+        -0.007594428251821489,
+        -0.005453406926219008
+      ],
+      "nmae": [
+        -0.007280600400493826,
+        -0.008241968720013723,
+        -0.006267200384953805
+      ],
+      "nrmse": [
+        -0.009795572924218846,
+        -0.01109426850694954,
+        -0.008394628521610709
+      ],
+      "pearson": [
+        0.04665016557094694,
+        0.03580358129446019,
+        0.057544931582731225
+      ],
+      "psnr": [
+        1.5355611616973286,
+        1.3705810269448222,
+        1.6945205471913567
+      ],
+      "ssim": [
+        0.026485910516637724,
+        0.022406544565339907,
+        0.03073670989757325
+      ],
+      "unc_err_corr": [
+        -0.009373276291632442,
+        -0.019496013452565134,
+        0.0013859038020954256
+      ]
+    },
+    "stack_gp - pnp_drunet_v4": {
+      "calib_error": [
+        -0.0030491079390725768,
+        -0.006209165860517702,
+        0.00010894454309507819
+      ],
+      "coverage_90": [
+        0.004737176549658967,
+        0.0019394913076408388,
+        0.007628622228187256
+      ],
+      "crps": [
+        0.00011195069694980494,
+        -6.333027986248963e-05,
+        0.00034741689104433014
+      ],
+      "nmae": [
+        0.00014709652132431088,
+        -0.00011531356229381992,
+        0.000493718970059174
+      ],
+      "nrmse": [
+        0.00027023474640599913,
+        -7.629905269006764e-05,
+        0.0007332027013347518
+      ],
+      "pearson": [
+        -0.0015919696621768493,
+        -0.003185907508404796,
+        -0.00027834368207616694
+      ],
+      "psnr": [
+        -0.028369049086198497,
+        -0.11560162754118655,
+        0.06084159469888403
+      ],
+      "ssim": [
+        -9.155340897146562e-05,
+        -0.0016727109653285031,
+        0.0013321582882158194
+      ],
+      "unc_err_corr": [
+        0.014014586922919124,
+        0.009605607770150258,
+        0.01847757342142183
+      ]
+    },
+    "stack_gp - trust_the_fill_v4": {
+      "calib_error": [
+        0.00014589565025097088,
+        -0.0016462469863728392,
+        0.002004991059616889
+      ],
+      "coverage_90": [
+        -0.002402205241306158,
+        -0.004276759461200394,
+        -0.0006008436513872548
+      ],
+      "crps": [
+        -0.00039467680007665277,
+        -0.00048440065154944754,
+        -0.0003083593657927893
+      ],
+      "nmae": [
+        -0.0005596915218737501,
+        -0.0006909458423800984,
+        -0.00043495007153198197
+      ],
+      "nrmse": [
+        -0.0006441628379698357,
+        -0.000820858493811582,
+        -0.00047420444850575596
+      ],
+      "pearson": [
+        0.0014835538915529492,
+        0.000777118291610915,
+        0.002199843366460345
+      ],
+      "psnr": [
+        0.3099350999419002,
+        0.23796502093166605,
+        0.3857407054424965
+      ],
+      "ssim": [
+        0.003576766061362649,
+        0.0025118207719747004,
+        0.004665176360450929
+      ],
+      "unc_err_corr": [
+        0.005270971279503518,
+        0.0016231972048636068,
+        0.009010909492359477
+      ]
+    },
+    "stack_gp_pnp_drunet - gp_matern_2d_mlfit": {
+      "calib_error": [
+        0.0023583251570361828,
+        -0.001309545094055619,
+        0.006015003124202107
+      ],
+      "coverage_90": [
+        -0.012242119929654717,
+        -0.01706904799473005,
+        -0.007531177498521137
+      ],
+      "crps": [
+        -0.0011893249220093916,
+        -0.0016155448584967958,
+        -0.0008038632818015132
+      ],
+      "nmae": [
+        -0.0017298417025850131,
+        -0.0023176459442183998,
+        -0.0011947456507713588
+      ],
+      "nrmse": [
+        -0.0021919888931494977,
+        -0.0029169157777912047,
+        -0.0015644804937751024
+      ],
+      "pearson": [
+        0.026718572699083676,
+        0.018746804627674314,
+        0.034984531392666815
+      ],
+      "psnr": [
+        0.4194974558463237,
+        0.32989353689051387,
+        0.5099650574143706
+      ],
+      "ssim": [
+        0.0140723230963406,
+        0.009631450428150834,
+        0.01899843478953765
+      ],
+      "unc_err_corr": [
+        -0.018929127788361873,
+        -0.02673999613158308,
+        -0.010709484108735455
+      ]
+    },
+    "stack_gp_pnp_drunet - gp_mlfit_pnp_drunet": {
+      "calib_error": [
+        0.002020458406356461,
+        -0.0009551554355695994,
+        0.0049974809472334
+      ],
+      "coverage_90": [
+        -0.00460206310164206,
+        -0.009160080304779763,
+        -0.00013962499410966473
+      ],
+      "crps": [
+        -0.0007130536059486664,
+        -0.00102658104610542,
+        -0.00040541691285085694
+      ],
+      "nmae": [
+        -0.0011136024638033844,
+        -0.0015467898897839818,
+        -0.0006934900824597265
+      ],
+      "nrmse": [
+        -0.0013422872782077558,
+        -0.001818535482387852,
+        -0.0008676206957524003
+      ],
+      "pearson": [
+        0.02100270174278843,
+        0.013993793296009914,
+        0.02829595355746401
+      ],
+      "psnr": [
+        0.1852876000404208,
+        0.12641503995397038,
+        0.24673855589542382
+      ],
+      "ssim": [
+        0.00951618708822571,
+        0.005647539358610608,
+        0.013759262391160727
+      ],
+      "unc_err_corr": [
+        0.001145756191989603,
+        -0.004997036172830261,
+        0.007778876045726265
+      ]
+    },
+    "stack_gp_pnp_drunet - pnp_drunet_v4": {
+      "calib_error": [
+        0.0006256822190435507,
+        -0.001345058283654969,
+        0.00259726750200547
+      ],
+      "coverage_90": [
+        -0.0031673274987991844,
+        -0.005690154752779428,
+        -0.0006549895016542906
+      ],
+      "crps": [
+        -0.00018123945307994203,
+        -0.00027037095027977043,
+        -0.00010233090421918753
+      ],
+      "nmae": [
+        -0.00027854302687160983,
+        -0.0004005361749929946,
+        -0.00016864228464890518
+      ],
+      "nrmse": [
+        -0.00029889705942769465,
+        -0.0004666606867050916,
+        -0.00014299160411662681
+      ],
+      "pearson": [
+        0.0006026452928068296,
+        -0.00013293288825381663,
+        0.0013293387644264818
+      ],
+      "psnr": [
+        0.16414299386059394,
+        0.10852485951350432,
+        0.22350437348640045
+      ],
+      "ssim": [
+        0.002425736025490674,
+        0.001430245775479479,
+        0.0034138763936967433
+      ],
+      "unc_err_corr": [
+        0.001503078161651384,
+        -0.0018067167815075803,
+        0.004828748169560847
+      ]
+    },
+    "tier1_depthcal - trust_the_fill_v4": {
+      "calib_error": [
+        -0.007610815715786433,
+        -0.011574494046317534,
+        -0.003813322721315448
+      ],
+      "coverage_90": [
+        -0.001765715838182926,
+        -0.008540762237806488,
+        0.0044247998905150064
+      ],
+      "crps": [
+        -6.869479110374733e-05,
+        -0.00011031896319103679,
+        -2.917967275788406e-05
+      ],
+      "nmae": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nrmse": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pearson": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psnr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ssim": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unc_err_corr": [
+        0.0009457077281963671,
+        -0.0018543134071271321,
+        0.003753688545030711
+      ]
+    },
+    "trust_the_fill_v4 - gp_matern_2d_mlfit": {
+      "calib_error": [
+        -0.0014623606513309154,
+        -0.004524497554125909,
+        0.0015099710605759862
+      ],
+      "coverage_90": [
+        -0.0019354106398904076,
+        -0.00657006924638947,
+        0.0022652015509817733
+      ],
+      "crps": [
+        -0.0005014579719029923,
+        -0.0008638523906639008,
+        -0.0001473825938101344
+      ],
+      "nmae": [
+        -0.0007445106325153422,
+        -0.0012398375835104372,
+        -0.0002617163808288302
+      ],
+      "nrmse": [
+        -0.0009786942493459681,
+        -0.0015464534744311588,
+        -0.0004185952295299798
+      ],
+      "pearson": [
+        0.023040403852547044,
+        0.015209599744666806,
+        0.031203948831422006
+      ],
+      "psnr": [
+        -0.082949687042369,
+        -0.19971682525112583,
+        0.03398880710188625
+      ],
+      "ssim": [
+        0.007978267600515811,
+        0.00339860512971749,
+        0.012977105502020827
+      ],
+      "unc_err_corr": [
+        -0.011688590306597654,
+        -0.021297583973644223,
+        -0.001874445158052627
+      ]
+    }
+  },
+  "edge_interior": {
+    "biharmonic_pnp_drunet_eqcut": {
+      "afm_height/cov90_interior": [
+        0.8465084449848649,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9229505414741825,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8756947782080269,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8755654176675369,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9372691868386774,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8474065816669003,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8628175420442217,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8911041692025197,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8336139170509023,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8869746985408051,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8554862689046955,
+        120
+      ]
+    },
+    "gp_matern_2d_mlfit": {
+      "afm_height/cov90_interior": [
+        0.8436129200003167,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9262476893424109,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8597215048464432,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.857001627783354,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9510850754522605,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.843098813892886,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8796534029677826,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.9111446755542255,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8360299991713603,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8885007756174622,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.861537171254566,
+        120
+      ]
+    },
+    "gp_mlfit_depthcal": {
+      "afm_height/cov90_interior": [
+        0.8582552908526887,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.8980613390564328,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8980404131240471,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8965402893155557,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.8979126291490799,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8890924920478579,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8913759072688832,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8498861192413368,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8070510899415104,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.9022618192971558,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8670387787686382,
+        120
+      ]
+    },
+    "gp_mlfit_pnp_drunet": {
+      "afm_height/cov90_interior": [
+        0.8406258566497109,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9181661172386228,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8629875109555073,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8643571132906916,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9426755598817756,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8483107673310143,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8610835651287122,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8927068459927306,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8306552948553059,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8960823526522507,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8571458702113148,
+        120
+      ]
+    },
+    "kalman_noB_uq": {
+      "afm_height/cov90_interior": [
+        0.8314355408778781,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9247956445692295,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8578047963160588,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.865816308690425,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9473442301474857,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8345549599136576,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8697125162874756,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.9073157674108885,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8180937564433358,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.9082139617720701,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8257565830808195,
+        120
+      ]
+    },
+    "pnp_drunet_v4": {
+      "afm_height/cov90_interior": [
+        0.8460248657741184,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9191883202900372,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8755142298322464,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8706382610329675,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9286634770310803,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8291259580139165,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.886025348410512,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8934840803841939,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8537487870398457,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8764961727767888,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8573767852464774,
+        120
+      ]
+    },
+    "stack_gp": {
+      "afm_height/cov90_interior": [
+        0.846964545295435,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9196666602443746,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8569792456472689,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8656780804041665,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9377159261704024,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8332416199052615,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8807701467159194,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.9076953166068569,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8557625835944497,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8766854331685077,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8620266678155208,
+        120
+      ]
+    },
+    "stack_gp_pnp_drunet": {
+      "afm_height/cov90_interior": [
+        0.8404318798649492,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9164113297961097,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8639175406743231,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8717989309488746,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9265409282087465,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8243339687734187,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8675930226720493,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8934386004003897,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8565456550023081,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8731104344974481,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8611705762784185,
+        120
+      ]
+    },
+    "tier1_depthcal": {
+      "afm_height/cov90_interior": [
+        0.8735358652303629,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.8914743370740786,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8999674518728026,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.9050227096163883,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.8938824204813297,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.8878101217267229,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8981732523953415,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.8801637385050136,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8543663922250389,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8918663292744926,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8730221688632022,
+        120
+      ]
+    },
+    "trust_the_fill_v4": {
+      "afm_height/cov90_interior": [
+        0.8456560733967535,
+        48
+      ],
+      "blobs/cov90_edge": [
+        0.9233435109507558,
+        63
+      ],
+      "blobs/cov90_interior": [
+        0.8677756636672584,
+        63
+      ],
+      "kpfm/cov90_interior": [
+        0.8714048505288274,
+        25
+      ],
+      "lakes/cov90_edge": [
+        0.9408418087862647,
+        63
+      ],
+      "lakes/cov90_interior": [
+        0.837531957498906,
+        63
+      ],
+      "pfm_amplitude/cov90_interior": [
+        0.8798324519534624,
+        51
+      ],
+      "scan_lines/cov90_edge": [
+        0.9065171313788029,
+        63
+      ],
+      "scan_lines/cov90_interior": [
+        0.8435391941423082,
+        63
+      ],
+      "stem/cov90_interior": [
+        0.8788550945516198,
+        39
+      ],
+      "topography/cov90_interior": [
+        0.8542202936916721,
+        120
+      ]
+    }
+  },
+  "gp_mlfit_depthcal_holdout": {
+    "applied": 315,
+    "deep_bin_global_scale": 150,
+    "fallback": 0
+  },
+  "macro": {
+    "biharmonic_pnp_drunet_eqcut": {
+      "calib_error": 0.04454825302716338,
+      "coverage_90": 0.891638037356444,
+      "crps": 0.03153130731510731,
+      "nmae": 0.04373344583344425,
+      "nrmse": 0.05734938887634205,
+      "pearson": 0.7531275250761557,
+      "psnr": 29.338444508748314,
+      "seconds_mean": 4.892681138639366,
+      "ssim": 0.7024365411480975,
+      "unc_err_corr": 0.2953773286108616
+    },
+    "gp_matern_2d_mlfit": {
+      "calib_error": 0.046927666719667555,
+      "coverage_90": 0.8964702418947972,
+      "crps": 0.031178271654659574,
+      "nmae": 0.04317946569386712,
+      "nrmse": 0.05671836220307778,
+      "pearson": 0.7488130554518142,
+      "psnr": 29.309747477795685,
+      "seconds_mean": 14.528472812302738,
+      "ssim": 0.6969773278404687,
+      "unc_err_corr": 0.3116445445639579
+    },
+    "gp_mlfit_depthcal": {
+      "calib_error": 0.04119652168285096,
+      "coverage_90": 0.8876281704441668,
+      "crps": 0.0310759801736356,
+      "nmae": 0.04317946569386712,
+      "nrmse": 0.05671836220307778,
+      "pearson": 0.7488130554518142,
+      "psnr": 29.309747477795685,
+      "seconds_mean": 14.296103772593073,
+      "ssim": 0.6969773278404687,
+      "unc_err_corr": 0.3103241324092511
+    },
+    "gp_mlfit_pnp_drunet": {
+      "calib_error": 0.047265533470347273,
+      "coverage_90": 0.8888301850667845,
+      "crps": 0.030702000338598847,
+      "nmae": 0.04256322645508548,
+      "nrmse": 0.055868660588136033,
+      "pearson": 0.7545289264081094,
+      "psnr": 29.54395733360159,
+      "seconds_mean": 15.593306221449195,
+      "ssim": 0.7015334638485836,
+      "unc_err_corr": 0.2915696605836064
+    },
+    "kalman_noB_uq": {
+      "calib_error": 0.05714790213176987,
+      "coverage_90": 0.9003111629939057,
+      "crps": 0.036830362460402465,
+      "nmae": 0.049155863939971844,
+      "nrmse": 0.06489107803998082,
+      "pearson": 0.7266868476249673,
+      "psnr": 28.001171728997893,
+      "seconds_mean": 0.7011786487283929,
+      "ssim": 0.6820464509857095,
+      "unc_err_corr": 0.3146002018284962
+    },
+    "pnp_drunet_v4": {
+      "calib_error": 0.0486603096576602,
+      "coverage_90": 0.8873954494639416,
+      "crps": 0.030170186185730127,
+      "nmae": 0.04172816701815372,
+      "nrmse": 0.054825270369355965,
+      "pearson": 0.7749289828580911,
+      "psnr": 29.56510193978141,
+      "seconds_mean": 4.68965036643953,
+      "ssim": 0.7086239149113188,
+      "unc_err_corr": 0.2912123386139447
+    },
+    "stack_gp": {
+      "calib_error": 0.04561120171858761,
+      "coverage_90": 0.8921326260136004,
+      "crps": 0.030282136882679934,
+      "nmae": 0.041875263539478014,
+      "nrmse": 0.055095505115761965,
+      "pearson": 0.7733370131959142,
+      "psnr": 29.536732890695216,
+      "seconds_mean": 14.241371141171767,
+      "ssim": 0.7085323615023472,
+      "unc_err_corr": 0.30522692553686376
+    },
+    "stack_gp_pnp_drunet": {
+      "calib_error": 0.049285991876703746,
+      "coverage_90": 0.8842281219651424,
+      "crps": 0.029988946732650186,
+      "nmae": 0.041449623991282096,
+      "nrmse": 0.054526373309928274,
+      "pearson": 0.7755316281508979,
+      "psnr": 29.729244933642008,
+      "seconds_mean": 15.402191858393678,
+      "ssim": 0.7110496509368093,
+      "unc_err_corr": 0.292715416775596
+    },
+    "tier1_depthcal": {
+      "calib_error": 0.0378544903525502,
+      "coverage_90": 0.892769115416724,
+      "crps": 0.030608118891652842,
+      "nmae": 0.04243495506135176,
+      "nrmse": 0.0557396679537318,
+      "pearson": 0.7718534593043613,
+      "psnr": 29.22679779075332,
+      "seconds_mean": 5.033624677377932,
+      "ssim": 0.7049555954409844,
+      "unc_err_corr": 0.3009016619855566
+    },
+    "trust_the_fill_v4": {
+      "calib_error": 0.045465306068336646,
+      "coverage_90": 0.8945348312549066,
+      "crps": 0.03067681368275658,
+      "nmae": 0.04243495506135176,
+      "nrmse": 0.0557396679537318,
+      "pearson": 0.7718534593043613,
+      "psnr": 29.22679779075332,
+      "seconds_mean": 3.5050170512776173,
+      "ssim": 0.7049555954409844,
+      "unc_err_corr": 0.29995595425736016
+    }
+  },
+  "n_boot": 10000,
+  "n_sources": 81,
+  "n_strata": 10,
+  "repro_vs_v42_log": {
+    "biharmonic_pnp_drunet_eqcut": {
+      "calib_error": 0.011676396997497937,
+      "coverage_90": 0.015557830092118752,
+      "crps": 0.0005095907542603945,
+      "nmae": 6.633435811116695e-05,
+      "nrmse": 5.5408832390621554e-05,
+      "pearson": 9.506345979803932e-05,
+      "psnr": 0.07062291256080755,
+      "ssim": 0.00046288164783162,
+      "unc_err_corr": 0.006960878136951509
+    },
+    "gp_matern_2d_mlfit": {
+      "calib_error": 0.010188919549989406,
+      "coverage_90": 0.005518998089577676,
+      "crps": 0.00010478072037299786,
+      "nmae": 6.633435811116695e-05,
+      "nrmse": 5.5408832390621554e-05,
+      "pearson": 9.506345979803932e-05,
+      "psnr": 0.0048346989629912684,
+      "ssim": 0.00046288164783162,
+      "unc_err_corr": 0.0003722782392114876
+    },
+    "kalman_noB_uq": {
+      "calib_error": 0.0,
+      "coverage_90": 0.0,
+      "crps": 0.0,
+      "nmae": 0.0,
+      "nrmse": 0.0,
+      "pearson": 0.0,
+      "psnr": 0.0,
+      "ssim": 0.0,
+      "unc_err_corr": 0.0
+    },
+    "pnp_drunet_v4": {
+      "calib_error": 0.0,
+      "coverage_90": 0.0,
+      "crps": 0.0,
+      "nmae": 0.0,
+      "nrmse": 0.0,
+      "pearson": 0.0,
+      "psnr": 0.0,
+      "ssim": 0.0,
+      "unc_err_corr": 0.0
+    },
+    "trust_the_fill_v4": {
+      "calib_error": 0.0,
+      "coverage_90": 0.0,
+      "crps": 0.0,
+      "nmae": 0.0,
+      "nrmse": 0.0,
+      "pearson": 0.0,
+      "psnr": 0.0,
+      "ssim": 0.0,
+      "unc_err_corr": 0.0
+    }
+  },
+  "seed": 20261217,
+  "stack_gp_weight": {
+    "mean": 0.5120009859015882,
+    "median": 0.5074798812516723,
+    "n": 315
+  },
+  "tier1_depthcal_holdout": {
+    "applied": 315,
+    "deep_bin_global_scale": 150,
+    "fallback": 0
+  }
+}

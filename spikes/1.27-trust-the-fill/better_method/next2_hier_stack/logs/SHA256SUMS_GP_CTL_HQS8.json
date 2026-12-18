@@ -1,0 +1,16 @@
+{
+  "better_method/next2_hier_stack/eval_server_gp_ctl_hqs8.py": "e1c96d83e968d8c5758d018ce2f444f092512ae6593614bb1ce80a85a00ec74a",
+  "better_method/next2_hier_stack/logs/infer_122_gp_ctl_hqs8_manifest.json": "2acd1c2748732d56ea4c6ebb23c6cdff442c7cc68c62794cc8a534465d0803a7",
+  "better_method/next2_hier_stack/logs/infer_122_gp_ctl_hqs8_per_image.csv": "4a36cbefa4b92ce11c4344e67bf698f1451c81b69f4cd3a9935a5066a962c2e1",
+  "better_method/next2_hier_stack/logs/server_afm_height_gp_mlfit_pnp_drunet_dpir_hqs8.json": "1a813ee3f18feca414c89cc19ff1e48de503b4d223599add2b3279773ee7bdcb",
+  "better_method/next2_hier_stack/logs/server_kpfm_gp_mlfit_pnp_drunet_dpir_hqs8.json": "49c0b13a55e095566157caf17a536ee3e043359c6f2eb7f5e7f63cf2ec7fd6ec",
+  "better_method/next2_hier_stack/logs/server_pfm_amplitude_gp_mlfit_pnp_drunet_dpir_hqs8.json": "9aec7b961a067d6683a934be25ec87f313034d238472e4a9df87f1818a395bf0",
+  "better_method/next2_hier_stack/logs/server_query_log_gp_ctl_hqs8.json": "7fd983d7cdddf7587a0833a327a1d32a786b4d7efcc73bc14ac6d01a8bdfa838",
+  "better_method/next2_hier_stack/logs/server_stem_gp_mlfit_pnp_drunet_dpir_hqs8.json": "8af924295b7d9ab1f47550caf9483de177bdb52dcdfce7c1a888f9ac5e36d68b",
+  "better_method/next2_hier_stack/logs/server_topography_gp_mlfit_pnp_drunet_dpir_hqs8.json": "b1908a3a559453c3d4bf97380843d4d488bf9629d0dbe399f35a8a6777d8018f",
+  "better_method/next2_hier_stack/preds_122_gp_ctl_hqs8/afm_height_gp_mlfit_pnp_drunet_dpir_hqs8.npz": "c688b9fecea12b850d8512b2180ea839d58787b4212c02fc1106103ca55f9953",
+  "better_method/next2_hier_stack/preds_122_gp_ctl_hqs8/kpfm_gp_mlfit_pnp_drunet_dpir_hqs8.npz": "28dd857328836c608e3656f82c96c5596180b78950f93a61c3b40e5e7e615f94",
+  "better_method/next2_hier_stack/preds_122_gp_ctl_hqs8/pfm_amplitude_gp_mlfit_pnp_drunet_dpir_hqs8.npz": "c1c4c3b6c16966d63e74b2b95e440446b97ca079e29f3c01f8495ed2714d069b",
+  "better_method/next2_hier_stack/preds_122_gp_ctl_hqs8/stem_gp_mlfit_pnp_drunet_dpir_hqs8.npz": "6f3ca99d36f7dd4b64e1be1ed2de6a3019a265a068abcde529eb33edaaf6c737",
+  "better_method/next2_hier_stack/preds_122_gp_ctl_hqs8/topography_gp_mlfit_pnp_drunet_dpir_hqs8.npz": "fe1c081fafae6ac1f1dc3889d4c72e5e2c929e2993d86bcdf118bd3c5673eb36"
+}
